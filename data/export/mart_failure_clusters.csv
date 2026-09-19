@@ -1,0 +1,13 @@
+cluster_id,issue_count,top_failure_classes,severities,owner_team,sample_text
+7,58,tool_timeout,P0,Agent Tools,Tool `shell` timed out after 143s on task TASK-0117
+4,57,hallucinated_api,P0,Codegen Quality,Hallucinated API `fake_36` imported in README.md on task TASK-0041
+1,52,permission_denied,P1,Agent Tools,Permission denied for `search_code` under sandbox on task TASK-0050
+8,46,plan_loop,P1,Agent Planning,Planning loop: repeated step `propose_patch` 4 times on task TASK-0033
+2,43,test_fail,P0,Eval & Regression,Eval gate failed on task TASK-0065: 4 tests red after agent done
+3,39,context_overflow,P1,Retrieval & Context,Context overflow dropped instructions for task TASK-0155
+6,37,wrong_edit,P0,Codegen Quality,Wrong edit on src/app.py for task TASK-0136; expected change in pkg/utils.ts
+11,36,tool_error,P0,Agent Tools,Tool `run_tests` failed on task TASK-0155: rate limited
+0,27,wrong_file,P1,Retrieval & Context,Retrieved irrelevant file tests/test_api.py for task TASK-0026; needed tests/test_api.py
+9,27,wrong_file,P1,Retrieval & Context,Retrieved irrelevant file README.md for task TASK-0183; needed tests/test_api.py
+5,23,flaky_eval,P2,Eval & Regression,Flaky eval harness flake on task TASK-0087; rerun passed
+10,12,tool_error,P0,Agent Tools,Tool `read_file` failed on task TASK-0025: unexpected empty stdout

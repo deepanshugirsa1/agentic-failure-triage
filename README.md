@@ -1,46 +1,113 @@
-# Agentic Failure-Triage Workflow for Autonomy Evaluation
+# Agentic Autonomy Failure Triage
 
-LLM-powered workflow that triages detected driving failures: **cluster → deduplicate → attribute root cause → route to owners → propose fixes** with supporting evidence.
+Production-style **coding-agent evaluation triage**: ingest AI software-engineer run failures, **cluster** near-duplicates, **attribute** them with a fixed failure taxonomy, **route** to owning teams, and export **BI-ready marts** for reliability dashboards.
 
-> **Status: ~40% complete** — clustering, owner routing, and LangGraph skeleton run offline on sample failures. Full LLM tool-calling, evidence retrieval, and production backlog integration are future scope.
+Built for the same problem space as agents like **Devin**: when an autonomous coding agent fails a task, you need ranked, attributable signal — not a raw log dump.
 
-## What works today (40%)
+## Why this exists
 
-- Sample failure corpus generator (disengagements / soft stops / remote assist)
-- Embeddings-based clustering scaffold (hash/TF-IDF style offline; swap-in for real embeddings)
-- Deduplication of near-duplicate failure signatures
-- Owner routing table (`configs/owners.yaml`)
-- LangGraph-style state machine skeleton (`src/graph/triage_graph.py`)
-- Candidate fix proposal stub from nearest historical cluster centroids
+Coding agents fail in patterned ways (wrong edit, tool timeout, hallucinated API, test-gate fail). Without clustering + taxonomy + ownership:
+
+- the same bug opens 40 tickets
+- P0 regressions hide under noise
+- eval teams cannot prove whether a model/prompt/tool change helped
+
+This repo turns noisy **agent-run telemetry** into prioritized, actionable clusters.
+
+## Architecture
+
+```
+agent eval runs (JSONL)
+        │
+        ▼
+  failure taxonomy (configs/failure_taxonomy.yaml)
+        │
+        ▼
+  TF-IDF cluster + near-dupe collapse
+        │
+        ▼
+  attribute stage / severity → route owners (configs/owners.yaml)
+        │
+        ▼
+  fix proposals + triage_report.json
+        │
+        ▼
+  mart_failure_events / mart_failure_clusters / mart_fix_proposals  (CSV)
+```
+
+## Eval schema (canonical event)
+
+| Field | Type | Meaning |
+|-------|------|---------|
+| `issue_id` | string | Unique failure id |
+| `run_id` | string | Agent run identifier |
+| `task_id` | string | Eval task the agent attempted |
+| `agent_version` | string | Agent / model build under test |
+| `failure_class` | enum | Taxonomy class (see below) |
+| `stage` | enum | `tool_use` / `retrieval` / `planning` / `codegen` / `evaluation` |
+| `severity` | enum | `P0` / `P1` / `P2` |
+| `text` | string | Failure message / stack summary |
+| `latency_ms` | int | Run latency |
+| `tokens_in` / `tokens_out` | int | Token telemetry |
+
+Full docs: [docs/EVAL_SCHEMA.md](docs/EVAL_SCHEMA.md) · [docs/FAILURE_TAXONOMY.md](docs/FAILURE_TAXONOMY.md) · [docs/HOW_DEVIN_LIKE_AGENTS_USE_THIS.md](docs/HOW_DEVIN_LIKE_AGENTS_USE_THIS.md)
+
+## Failure taxonomy (excerpt)
+
+| Class | Stage | Severity |
+|-------|-------|----------|
+| `tool_error` / `tool_timeout` | tool_use | P0 |
+| `wrong_edit` / `hallucinated_api` | codegen | P0 |
+| `test_fail` | evaluation | P0 |
+| `wrong_file` / `context_overflow` | retrieval | P1 |
+| `plan_loop` | planning | P1 |
+| `flaky_eval` | evaluation | P2 |
 
 ## Quick start
 
 ```bash
+python -m venv .venv
+# Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+
 python -m src.data.sample_failures --n 500 --out data/sample/failures.jsonl
-python -m src.pipelines.run_triage --input data/sample/failures.jsonl --out data/sample/triage_report.json
+python -m src.pipelines.run_triage \
+  --input data/sample/failures.jsonl \
+  --out data/sample/triage_report.json \
+  --export-dir data/export
+
 pytest tests/ -q
 ```
 
-## Workflow (current)
+Sample run output is committed under `data/sample/` and `data/export/` so reviewers can inspect without running anything.
 
+## Sample report shape
+
+```json
+{
+  "summary": {
+    "input_issues": 500,
+    "kept_after_dedupe": 470,
+    "routed": 470,
+    "by_failure_class": { "test_fail": 52, "wrong_edit": 48 },
+    "by_severity": { "P0": 280, "P1": 160, "P2": 30 }
+  }
+}
 ```
-failures → embed/cluster → dedupe → root-cause label (rule+stub) → owner route → fix proposal stub → report
-```
 
-## Future scope (remaining ~60%)
+## How Devin-like agents use this
 
-| Area | Planned work |
-|------|----------------|
-| LLM agents | Real LangGraph nodes with tool calls (metric lookup, log fetch, similar-issue search) |
-| Embeddings | Sentence-transformer / OpenAI embeddings; HNSW index for 5k+ backlog |
-| Root cause | Multi-signal attribution (map tile, weather, software version, metric deltas) |
-| Evidence packs | Trace links, metric screenshots, proposed PR templates for eng review |
-| Scale | Batch triage Airflow job; Slack/Jira routing; human-in-the-loop approval |
+1. **Instrument** each agent run with the eval schema above (success/fail, tool traces, task id).
+2. **Ingest** failed runs into this pipeline (batch or near-real-time).
+3. **Cluster + attribute** so identical root causes collapse into one ticket.
+4. **Route** P0 clusters to Agent Tools / Retrieval / Codegen / Eval owners.
+5. **Track** cluster volume and severity over agent versions in BI (CSV marts load cleanly into Metabase, Streamlit, or any warehouse).
+
+See [docs/HOW_DEVIN_LIKE_AGENTS_USE_THIS.md](docs/HOW_DEVIN_LIKE_AGENTS_USE_THIS.md).
 
 ## Stack
 
-Python, LangChain / LangGraph (scaffolded), scikit-learn, PyYAML, pytest
+Python, scikit-learn (TF-IDF + MiniBatchKMeans), PyYAML, pandas, pytest
 
 ## License
 

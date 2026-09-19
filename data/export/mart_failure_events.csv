@@ -1,0 +1,458 @@
+issue_id,run_id,task_id,agent_version,failure_class,stage,severity,cluster,latency_ms,tokens_in,tokens_out,owner_team,owner_slack,text
+AF-00000,run_9779,TASK-0155,devin-sim-1.1,tool_error,tool_use,P0,11,34299,28840,6299,Agent Tools,#agent-tools,Tool `run_tests` failed on task TASK-0155: rate limited
+AF-00001,run_8404,TASK-0026,devin-sim-1.0,wrong_file,retrieval,P1,0,20064,18293,1856,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0026; needed tests/test_api.py
+AF-00002,run_4190,TASK-0111,devin-sim-0.9,tool_error,tool_use,P0,11,43687,18104,7150,Agent Tools,#agent-tools,Tool `browser` failed on task TASK-0111: rate limited
+AF-00003,run_7146,TASK-0155,devin-sim-1.1,context_overflow,retrieval,P1,3,33565,14982,7741,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0155
+AF-00004,run_5280,TASK-0065,devin-sim-0.9,test_fail,evaluation,P0,2,10365,22797,5375,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0065: 4 tests red after agent done
+AF-00005,run_8242,TASK-0087,devin-sim-1.1,flaky_eval,evaluation,P2,5,17559,35974,2342,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0087; rerun passed
+AF-00006,run_6982,TASK-0136,devin-sim-1.0,wrong_edit,codegen,P0,6,31791,11446,6256,Codegen Quality,#agent-codegen,Wrong edit on src/app.py for task TASK-0136; expected change in pkg/utils.ts
+AF-00007,run_5239,TASK-0092,devin-sim-1.1,wrong_file,retrieval,P1,0,25522,3628,6131,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0092; needed src/app.py
+AF-00008,run_4930,TASK-0127,devin-sim-1.1,wrong_file,retrieval,P1,0,9813,11423,3297,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0127; needed src/app.py
+AF-00009,run_6956,TASK-0170,devin-sim-0.9,flaky_eval,evaluation,P2,5,25155,20448,6281,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0170; rerun passed
+AF-00010,run_1810,TASK-0133,devin-sim-1.1,flaky_eval,evaluation,P2,5,32561,28022,3721,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0133; rerun passed
+AF-00011,run_4428,TASK-0033,devin-sim-0.9,plan_loop,planning,P1,8,13707,27506,5060,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 4 times on task TASK-0033
+AF-00012,run_7296,TASK-0073,devin-sim-1.0,context_overflow,retrieval,P1,3,12110,30687,7754,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0073
+AF-00013,run_9122,TASK-0155,devin-sim-0.9,wrong_edit,codegen,P0,6,20618,28309,1658,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0155; expected change in README.md
+AF-00014,run_7474,TASK-0061,devin-sim-1.0,plan_loop,planning,P1,8,19557,12692,5037,Agent Planning,#agent-planning,Planning loop: repeated step `fix_imports` 7 times on task TASK-0061
+AF-00015,run_5445,TASK-0117,devin-sim-0.9,tool_timeout,tool_use,P0,7,14977,26593,1198,Agent Tools,#agent-tools,Tool `shell` timed out after 143s on task TASK-0117
+AF-00016,run_4121,TASK-0021,devin-sim-1.0,context_overflow,retrieval,P1,3,26673,12142,231,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0021
+AF-00018,run_4272,TASK-0161,devin-sim-1.1,test_fail,evaluation,P0,2,644,35898,4365,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0161: 4 tests red after agent done
+AF-00019,run_7571,TASK-0061,devin-sim-1.1,tool_timeout,tool_use,P0,7,42256,30861,2599,Agent Tools,#agent-tools,Tool `run_tests` timed out after 130s on task TASK-0061
+AF-00020,run_3789,TASK-0123,devin-sim-1.1,tool_timeout,tool_use,P0,7,20809,32425,7707,Agent Tools,#agent-tools,Tool `browser` timed out after 35s on task TASK-0123
+AF-00021,run_2626,TASK-0041,devin-sim-0.9,hallucinated_api,codegen,P0,4,24085,2273,2425,Codegen Quality,#agent-codegen,Hallucinated API `fake_36` imported in README.md on task TASK-0041
+AF-00022,run_2043,TASK-0193,devin-sim-1.0,test_fail,evaluation,P0,2,21235,12979,225,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0193: 7 tests red after agent done
+AF-00023,run_1047,TASK-0067,devin-sim-1.1,plan_loop,planning,P1,8,42658,10018,303,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 5 times on task TASK-0067
+AF-00024,run_1403,TASK-0014,devin-sim-0.9,tool_timeout,tool_use,P0,7,12766,12757,7984,Agent Tools,#agent-tools,Tool `search_code` timed out after 56s on task TASK-0014
+AF-00025,run_3513,TASK-0064,devin-sim-0.9,plan_loop,planning,P1,8,1004,27267,7756,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 5 times on task TASK-0064
+AF-00026,run_1225,TASK-0060,devin-sim-1.1,tool_timeout,tool_use,P0,7,3980,29689,6616,Agent Tools,#agent-tools,Tool `run_tests` timed out after 117s on task TASK-0060
+AF-00027,run_5574,TASK-0087,devin-sim-1.0,tool_timeout,tool_use,P0,7,14255,38247,4192,Agent Tools,#agent-tools,Tool `shell` timed out after 89s on task TASK-0087
+AF-00028,run_7509,TASK-0192,devin-sim-0.9,wrong_edit,codegen,P0,6,33747,17055,101,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0192; expected change in src/app.py
+AF-00029,run_8621,TASK-0034,devin-sim-0.9,flaky_eval,evaluation,P2,5,29927,4811,2339,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0034; rerun passed
+AF-00030,run_7779,TASK-0050,devin-sim-1.0,permission_denied,tool_use,P1,1,13185,16796,995,Agent Tools,#agent-tools,Permission denied for `search_code` under sandbox on task TASK-0050
+AF-00031,run_3417,TASK-0185,devin-sim-0.9,hallucinated_api,codegen,P0,4,44757,29967,6734,Codegen Quality,#agent-codegen,Hallucinated API `fake_11` imported in src/app.py on task TASK-0185
+AF-00032,run_3868,TASK-0191,devin-sim-0.9,permission_denied,tool_use,P1,1,41566,6182,7326,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0191
+AF-00033,run_7380,TASK-0120,devin-sim-0.9,flaky_eval,evaluation,P2,5,8928,7398,6656,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0120; rerun passed
+AF-00035,run_1443,TASK-0037,devin-sim-0.9,test_fail,evaluation,P0,2,16937,37069,4213,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0037: 7 tests red after agent done
+AF-00036,run_8591,TASK-0021,devin-sim-1.1,permission_denied,tool_use,P1,1,40638,9975,7837,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0021
+AF-00037,run_5824,TASK-0160,devin-sim-0.9,hallucinated_api,codegen,P0,4,23237,38695,6867,Codegen Quality,#agent-codegen,Hallucinated API `fake_31` imported in README.md on task TASK-0160
+AF-00038,run_5300,TASK-0093,devin-sim-0.9,permission_denied,tool_use,P1,1,18876,24365,1898,Agent Tools,#agent-tools,Permission denied for `search_code` under sandbox on task TASK-0093
+AF-00039,run_3671,TASK-0074,devin-sim-1.1,hallucinated_api,codegen,P0,4,42708,26998,7334,Codegen Quality,#agent-codegen,Hallucinated API `fake_15` imported in src/db.py on task TASK-0074
+AF-00040,run_8238,TASK-0096,devin-sim-1.0,permission_denied,tool_use,P1,1,24065,30768,5081,Agent Tools,#agent-tools,Permission denied for `search_code` under sandbox on task TASK-0096
+AF-00041,run_2188,TASK-0058,devin-sim-1.1,tool_error,tool_use,P0,11,27724,25630,806,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0058: ENOENT
+AF-00042,run_8207,TASK-0145,devin-sim-1.0,context_overflow,retrieval,P1,3,26796,18084,6271,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0145
+AF-00043,run_6544,TASK-0159,devin-sim-0.9,flaky_eval,evaluation,P2,5,7873,5608,4541,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0159; rerun passed
+AF-00044,run_5428,TASK-0114,devin-sim-0.9,tool_error,tool_use,P0,11,27061,5995,7453,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0114: JSON schema mismatch
+AF-00045,run_7968,TASK-0024,devin-sim-0.9,permission_denied,tool_use,P1,1,30271,29356,2702,Agent Tools,#agent-tools,Permission denied for `search_code` under sandbox on task TASK-0024
+AF-00046,run_2418,TASK-0179,devin-sim-1.1,plan_loop,planning,P1,8,6820,3907,7492,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 5 times on task TASK-0179
+AF-00047,run_8021,TASK-0088,devin-sim-1.0,wrong_file,retrieval,P1,0,21675,6027,3042,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0088; needed src/app.py
+AF-00048,run_6733,TASK-0197,devin-sim-0.9,context_overflow,retrieval,P1,3,5662,19387,4726,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0197
+AF-00049,run_5126,TASK-0137,devin-sim-0.9,tool_error,tool_use,P0,11,20015,977,2450,Agent Tools,#agent-tools,Tool `run_tests` failed on task TASK-0137: JSON schema mismatch
+AF-00050,run_3554,TASK-0183,devin-sim-1.1,wrong_file,retrieval,P1,9,37692,2207,896,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0183; needed tests/test_api.py
+AF-00052,run_2406,TASK-0161,devin-sim-0.9,plan_loop,planning,P1,8,36935,24434,7841,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 3 times on task TASK-0161
+AF-00053,run_2081,TASK-0192,devin-sim-1.1,permission_denied,tool_use,P1,1,38106,28075,6567,Agent Tools,#agent-tools,Permission denied for `read_file` under sandbox on task TASK-0192
+AF-00054,run_5933,TASK-0089,devin-sim-1.0,permission_denied,tool_use,P1,1,4053,34119,3617,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0089
+AF-00055,run_7744,TASK-0162,devin-sim-1.0,tool_timeout,tool_use,P0,7,23017,2652,608,Agent Tools,#agent-tools,Tool `search_code` timed out after 70s on task TASK-0162
+AF-00056,run_7931,TASK-0001,devin-sim-0.9,context_overflow,retrieval,P1,3,17061,39211,4756,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0001
+AF-00057,run_5870,TASK-0109,devin-sim-0.9,test_fail,evaluation,P0,2,18942,23331,4323,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0109: 2 tests red after agent done
+AF-00058,run_9222,TASK-0052,devin-sim-1.0,context_overflow,retrieval,P1,3,5994,5209,7788,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0052
+AF-00059,run_9742,TASK-0189,devin-sim-1.0,tool_timeout,tool_use,P0,7,7074,16646,6728,Agent Tools,#agent-tools,Tool `read_file` timed out after 94s on task TASK-0189
+AF-00060,run_2331,TASK-0189,devin-sim-0.9,wrong_edit,codegen,P0,6,4466,23112,2839,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0189; expected change in src/db.py
+AF-00061,run_4083,TASK-0118,devin-sim-1.0,wrong_file,retrieval,P1,9,9024,17541,4260,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0118; needed README.md
+AF-00062,run_8651,TASK-0105,devin-sim-1.0,context_overflow,retrieval,P1,3,33055,21050,2186,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0105
+AF-00063,run_8815,TASK-0049,devin-sim-1.1,plan_loop,planning,P1,8,37020,2694,667,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 3 times on task TASK-0049
+AF-00064,run_4929,TASK-0113,devin-sim-1.1,wrong_edit,codegen,P0,6,31836,34333,3350,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0113; expected change in src/app.py
+AF-00065,run_1689,TASK-0142,devin-sim-1.1,hallucinated_api,codegen,P0,4,20341,30998,3424,Codegen Quality,#agent-codegen,Hallucinated API `fake_20` imported in src/db.py on task TASK-0142
+AF-00066,run_7073,TASK-0154,devin-sim-0.9,hallucinated_api,codegen,P0,4,34092,21240,3760,Codegen Quality,#agent-codegen,Hallucinated API `fake_37` imported in src/app.py on task TASK-0154
+AF-00067,run_8213,TASK-0142,devin-sim-1.1,tool_timeout,tool_use,P0,7,29362,6093,4048,Agent Tools,#agent-tools,Tool `shell` timed out after 178s on task TASK-0142
+AF-00069,run_5439,TASK-0009,devin-sim-0.9,flaky_eval,evaluation,P2,5,3968,11120,1987,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0009; rerun passed
+AF-00070,run_1522,TASK-0168,devin-sim-1.1,permission_denied,tool_use,P1,1,16624,29874,4339,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0168
+AF-00071,run_5542,TASK-0068,devin-sim-1.0,permission_denied,tool_use,P1,1,40947,12546,4717,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0068
+AF-00072,run_4586,TASK-0170,devin-sim-1.1,tool_timeout,tool_use,P0,7,41296,25344,5065,Agent Tools,#agent-tools,Tool `apply_patch` timed out after 157s on task TASK-0170
+AF-00073,run_5033,TASK-0036,devin-sim-1.0,hallucinated_api,codegen,P0,4,13977,6125,4807,Codegen Quality,#agent-codegen,Hallucinated API `fake_1` imported in src/db.py on task TASK-0036
+AF-00074,run_6582,TASK-0002,devin-sim-1.1,wrong_file,retrieval,P1,0,21592,39398,6103,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0002; needed src/app.py
+AF-00075,run_2026,TASK-0180,devin-sim-1.0,context_overflow,retrieval,P1,3,33012,32464,3548,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0180
+AF-00076,run_7603,TASK-0111,devin-sim-1.1,context_overflow,retrieval,P1,3,33799,25661,2804,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0111
+AF-00077,run_5184,TASK-0025,devin-sim-0.9,tool_error,tool_use,P0,10,44010,10055,3322,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0025: unexpected empty stdout
+AF-00078,run_8402,TASK-0158,devin-sim-0.9,tool_error,tool_use,P0,11,1856,2674,3012,Agent Tools,#agent-tools,Tool `run_tests` failed on task TASK-0158: JSON schema mismatch
+AF-00079,run_8788,TASK-0010,devin-sim-1.1,flaky_eval,evaluation,P2,5,33326,16040,6416,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0010; rerun passed
+AF-00080,run_5631,TASK-0010,devin-sim-0.9,hallucinated_api,codegen,P0,4,30542,21459,285,Codegen Quality,#agent-codegen,Hallucinated API `fake_34` imported in src/db.py on task TASK-0010
+AF-00081,run_4131,TASK-0080,devin-sim-1.1,plan_loop,planning,P1,8,38429,36150,2426,Agent Planning,#agent-planning,Planning loop: repeated step `fix_imports` 7 times on task TASK-0080
+AF-00082,run_1763,TASK-0118,devin-sim-1.1,plan_loop,planning,P1,8,15518,18269,5755,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 9 times on task TASK-0118
+AF-00084,run_4288,TASK-0119,devin-sim-0.9,plan_loop,planning,P1,8,3209,14359,1655,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 3 times on task TASK-0119
+AF-00086,run_9854,TASK-0069,devin-sim-1.1,wrong_edit,codegen,P0,6,9860,23834,4978,Codegen Quality,#agent-codegen,Wrong edit on src/db.py for task TASK-0069; expected change in src/db.py
+AF-00087,run_1013,TASK-0005,devin-sim-0.9,context_overflow,retrieval,P1,3,2916,22678,2042,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0005
+AF-00088,run_3300,TASK-0117,devin-sim-1.1,plan_loop,planning,P1,8,30287,36150,2172,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 9 times on task TASK-0117
+AF-00089,run_8015,TASK-0094,devin-sim-1.0,plan_loop,planning,P1,8,42072,17602,1160,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 11 times on task TASK-0094
+AF-00090,run_9860,TASK-0187,devin-sim-1.0,tool_error,tool_use,P0,11,12020,20885,6331,Agent Tools,#agent-tools,Tool `browser` failed on task TASK-0187: ENOENT
+AF-00091,run_5043,TASK-0010,devin-sim-0.9,hallucinated_api,codegen,P0,4,43975,12431,3949,Codegen Quality,#agent-codegen,Hallucinated API `fake_31` imported in pkg/utils.ts on task TASK-0010
+AF-00092,run_1999,TASK-0046,devin-sim-1.0,hallucinated_api,codegen,P0,4,12512,19835,282,Codegen Quality,#agent-codegen,Hallucinated API `fake_17` imported in src/app.py on task TASK-0046
+AF-00093,run_6376,TASK-0082,devin-sim-0.9,hallucinated_api,codegen,P0,4,41154,19454,6913,Codegen Quality,#agent-codegen,Hallucinated API `fake_21` imported in tests/test_api.py on task TASK-0082
+AF-00094,run_8774,TASK-0067,devin-sim-1.1,context_overflow,retrieval,P1,3,8772,6442,4848,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0067
+AF-00095,run_2381,TASK-0064,devin-sim-0.9,tool_error,tool_use,P0,11,31840,24995,3830,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0064: exit_code=1
+AF-00096,run_5798,TASK-0018,devin-sim-1.0,wrong_edit,codegen,P0,6,20710,6928,7178,Codegen Quality,#agent-codegen,Wrong edit on src/db.py for task TASK-0018; expected change in tests/test_api.py
+AF-00097,run_9183,TASK-0199,devin-sim-1.1,plan_loop,planning,P1,8,3759,14780,5886,Agent Planning,#agent-planning,Planning loop: repeated step `fix_imports` 8 times on task TASK-0199
+AF-00098,run_6720,TASK-0030,devin-sim-0.9,permission_denied,tool_use,P1,1,37082,3585,6901,Agent Tools,#agent-tools,Permission denied for `read_file` under sandbox on task TASK-0030
+AF-00099,run_3713,TASK-0147,devin-sim-1.1,tool_error,tool_use,P0,10,37202,13027,1037,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0147: unexpected empty stdout
+AF-00100,run_8148,TASK-0030,devin-sim-1.0,permission_denied,tool_use,P1,1,5636,39675,2156,Agent Tools,#agent-tools,Permission denied for `run_tests` under sandbox on task TASK-0030
+AF-00101,run_1819,TASK-0184,devin-sim-1.1,tool_error,tool_use,P0,11,18794,21679,1364,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0184: JSON schema mismatch
+AF-00103,run_4565,TASK-0047,devin-sim-1.1,tool_timeout,tool_use,P0,7,30557,21539,5819,Agent Tools,#agent-tools,Tool `browser` timed out after 122s on task TASK-0047
+AF-00104,run_1112,TASK-0113,devin-sim-0.9,plan_loop,planning,P1,8,35862,14658,4185,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 11 times on task TASK-0113
+AF-00105,run_2344,TASK-0082,devin-sim-1.0,test_fail,evaluation,P0,2,43277,10982,1468,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0082: 2 tests red after agent done
+AF-00106,run_7600,TASK-0040,devin-sim-1.0,context_overflow,retrieval,P1,3,39550,26012,3063,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0040
+AF-00107,run_1941,TASK-0103,devin-sim-1.1,test_fail,evaluation,P0,2,40698,28129,6931,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0103: 7 tests red after agent done
+AF-00108,run_9812,TASK-0159,devin-sim-1.1,permission_denied,tool_use,P1,1,17096,32296,5768,Agent Tools,#agent-tools,Permission denied for `run_tests` under sandbox on task TASK-0159
+AF-00109,run_4681,TASK-0177,devin-sim-0.9,flaky_eval,evaluation,P2,5,27159,23243,7486,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0177; rerun passed
+AF-00110,run_2465,TASK-0094,devin-sim-0.9,wrong_file,retrieval,P1,0,30868,2347,2748,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/app.py for task TASK-0094; needed src/db.py
+AF-00111,run_3502,TASK-0191,devin-sim-1.0,tool_error,tool_use,P0,11,9253,39037,1526,Agent Tools,#agent-tools,Tool `search_code` failed on task TASK-0191: exit_code=1
+AF-00112,run_9633,TASK-0104,devin-sim-0.9,test_fail,evaluation,P0,2,29432,27102,3989,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0104: 1 tests red after agent done
+AF-00113,run_9113,TASK-0023,devin-sim-0.9,permission_denied,tool_use,P1,1,44308,24751,7859,Agent Tools,#agent-tools,Permission denied for `read_file` under sandbox on task TASK-0023
+AF-00114,run_1872,TASK-0190,devin-sim-1.1,hallucinated_api,codegen,P0,4,38091,29847,4953,Codegen Quality,#agent-codegen,Hallucinated API `fake_12` imported in src/app.py on task TASK-0190
+AF-00115,run_6257,TASK-0108,devin-sim-1.0,test_fail,evaluation,P0,2,33133,29722,2403,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0108: 1 tests red after agent done
+AF-00116,run_9472,TASK-0074,devin-sim-1.0,permission_denied,tool_use,P1,1,5605,9699,7174,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0074
+AF-00117,run_5048,TASK-0020,devin-sim-0.9,plan_loop,planning,P1,8,11187,35220,5696,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 3 times on task TASK-0020
+AF-00118,run_3202,TASK-0170,devin-sim-0.9,tool_timeout,tool_use,P0,7,7424,1943,7523,Agent Tools,#agent-tools,Tool `run_tests` timed out after 110s on task TASK-0170
+AF-00120,run_9637,TASK-0037,devin-sim-0.9,tool_timeout,tool_use,P0,7,7564,10500,7000,Agent Tools,#agent-tools,Tool `browser` timed out after 172s on task TASK-0037
+AF-00121,run_9737,TASK-0076,devin-sim-1.0,tool_error,tool_use,P0,11,23882,21509,5300,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0076: exit_code=1
+AF-00122,run_8457,TASK-0168,devin-sim-1.1,tool_timeout,tool_use,P0,7,30747,13984,4495,Agent Tools,#agent-tools,Tool `browser` timed out after 141s on task TASK-0168
+AF-00123,run_8445,TASK-0186,devin-sim-0.9,tool_error,tool_use,P0,10,9636,36989,4271,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0186: unexpected empty stdout
+AF-00124,run_4577,TASK-0058,devin-sim-1.0,test_fail,evaluation,P0,2,35944,5596,3500,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0058: 2 tests red after agent done
+AF-00125,run_7475,TASK-0157,devin-sim-1.0,tool_timeout,tool_use,P0,7,13769,26568,5282,Agent Tools,#agent-tools,Tool `run_tests` timed out after 168s on task TASK-0157
+AF-00126,run_9874,TASK-0015,devin-sim-1.1,wrong_file,retrieval,P1,9,26348,2090,7904,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0015; needed pkg/utils.ts
+AF-00128,run_7525,TASK-0147,devin-sim-1.1,hallucinated_api,codegen,P0,4,15003,17062,1556,Codegen Quality,#agent-codegen,Hallucinated API `fake_6` imported in src/db.py on task TASK-0147
+AF-00129,run_3923,TASK-0081,devin-sim-1.1,context_overflow,retrieval,P1,3,6082,26392,5877,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0081
+AF-00130,run_7760,TASK-0061,devin-sim-0.9,context_overflow,retrieval,P1,3,41111,26880,1418,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0061
+AF-00131,run_7673,TASK-0174,devin-sim-0.9,tool_timeout,tool_use,P0,7,43233,21912,4390,Agent Tools,#agent-tools,Tool `read_file` timed out after 72s on task TASK-0174
+AF-00132,run_7461,TASK-0154,devin-sim-1.1,plan_loop,planning,P1,8,23473,16287,3550,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 5 times on task TASK-0154
+AF-00133,run_2587,TASK-0109,devin-sim-1.1,context_overflow,retrieval,P1,3,38159,34232,2658,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0109
+AF-00134,run_4625,TASK-0171,devin-sim-1.1,hallucinated_api,codegen,P0,4,42959,36993,2562,Codegen Quality,#agent-codegen,Hallucinated API `fake_32` imported in README.md on task TASK-0171
+AF-00135,run_6635,TASK-0187,devin-sim-1.0,permission_denied,tool_use,P1,1,31552,9988,4869,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0187
+AF-00137,run_7968,TASK-0002,devin-sim-1.0,hallucinated_api,codegen,P0,4,5383,5056,3150,Codegen Quality,#agent-codegen,Hallucinated API `fake_33` imported in src/db.py on task TASK-0002
+AF-00138,run_9395,TASK-0199,devin-sim-0.9,test_fail,evaluation,P0,2,44140,25490,603,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0199: 3 tests red after agent done
+AF-00139,run_2006,TASK-0028,devin-sim-1.1,flaky_eval,evaluation,P2,5,37497,23237,1452,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0028; rerun passed
+AF-00140,run_9927,TASK-0085,devin-sim-0.9,tool_timeout,tool_use,P0,7,44974,1755,4155,Agent Tools,#agent-tools,Tool `run_tests` timed out after 74s on task TASK-0085
+AF-00141,run_4822,TASK-0019,devin-sim-0.9,tool_timeout,tool_use,P0,7,2503,15065,5394,Agent Tools,#agent-tools,Tool `search_code` timed out after 78s on task TASK-0019
+AF-00142,run_3893,TASK-0071,devin-sim-0.9,plan_loop,planning,P1,8,33747,28720,6421,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 6 times on task TASK-0071
+AF-00143,run_2381,TASK-0098,devin-sim-0.9,tool_timeout,tool_use,P0,7,24116,11582,586,Agent Tools,#agent-tools,Tool `read_file` timed out after 115s on task TASK-0098
+AF-00144,run_6869,TASK-0011,devin-sim-1.1,wrong_file,retrieval,P1,0,37076,14017,1385,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/app.py for task TASK-0011; needed src/app.py
+AF-00145,run_1834,TASK-0030,devin-sim-1.0,tool_error,tool_use,P0,11,17872,22051,5915,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0030: rate limited
+AF-00146,run_4310,TASK-0052,devin-sim-1.0,wrong_file,retrieval,P1,9,10019,25203,1706,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0052; needed src/db.py
+AF-00147,run_8407,TASK-0150,devin-sim-0.9,context_overflow,retrieval,P1,3,18053,28116,7923,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0150
+AF-00148,run_9779,TASK-0028,devin-sim-1.1,permission_denied,tool_use,P1,1,39304,18452,1578,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0028
+AF-00149,run_5957,TASK-0044,devin-sim-1.0,context_overflow,retrieval,P1,3,37318,15155,5698,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0044
+AF-00150,run_4767,TASK-0006,devin-sim-0.9,test_fail,evaluation,P0,2,34154,4600,6621,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0006: 5 tests red after agent done
+AF-00151,run_6076,TASK-0112,devin-sim-1.0,hallucinated_api,codegen,P0,4,30514,33849,575,Codegen Quality,#agent-codegen,Hallucinated API `fake_21` imported in src/db.py on task TASK-0112
+AF-00152,run_9011,TASK-0001,devin-sim-0.9,hallucinated_api,codegen,P0,4,21254,33286,3834,Codegen Quality,#agent-codegen,Hallucinated API `fake_26` imported in src/db.py on task TASK-0001
+AF-00154,run_4093,TASK-0021,devin-sim-1.0,wrong_edit,codegen,P0,6,11144,2683,4224,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0021; expected change in src/app.py
+AF-00155,run_7294,TASK-0069,devin-sim-0.9,hallucinated_api,codegen,P0,4,33941,4742,454,Codegen Quality,#agent-codegen,Hallucinated API `fake_32` imported in pkg/utils.ts on task TASK-0069
+AF-00156,run_7227,TASK-0092,devin-sim-1.0,tool_timeout,tool_use,P0,7,6617,39868,3568,Agent Tools,#agent-tools,Tool `run_tests` timed out after 157s on task TASK-0092
+AF-00157,run_9323,TASK-0042,devin-sim-0.9,tool_error,tool_use,P0,11,36100,39156,2641,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0042: JSON schema mismatch
+AF-00158,run_5231,TASK-0106,devin-sim-0.9,test_fail,evaluation,P0,2,29525,13182,1774,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0106: 3 tests red after agent done
+AF-00159,run_4956,TASK-0196,devin-sim-1.0,tool_timeout,tool_use,P0,7,36070,25509,3063,Agent Tools,#agent-tools,Tool `shell` timed out after 118s on task TASK-0196
+AF-00160,run_4452,TASK-0160,devin-sim-1.0,flaky_eval,evaluation,P2,5,13246,26520,2835,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0160; rerun passed
+AF-00161,run_5505,TASK-0074,devin-sim-1.1,wrong_file,retrieval,P1,0,43587,15869,6912,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0074; needed src/db.py
+AF-00162,run_2633,TASK-0156,devin-sim-1.0,wrong_edit,codegen,P0,6,4885,26923,7939,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0156; expected change in README.md
+AF-00163,run_6548,TASK-0131,devin-sim-0.9,tool_error,tool_use,P0,11,42119,27376,7311,Agent Tools,#agent-tools,Tool `browser` failed on task TASK-0131: exit_code=1
+AF-00164,run_5069,TASK-0017,devin-sim-0.9,wrong_file,retrieval,P1,9,25637,31572,7493,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0017; needed README.md
+AF-00165,run_4912,TASK-0176,devin-sim-1.1,hallucinated_api,codegen,P0,4,6909,20115,1758,Codegen Quality,#agent-codegen,Hallucinated API `fake_3` imported in pkg/utils.ts on task TASK-0176
+AF-00166,run_9658,TASK-0048,devin-sim-1.1,wrong_file,retrieval,P1,0,26166,15291,982,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/app.py for task TASK-0048; needed pkg/utils.ts
+AF-00167,run_9189,TASK-0078,devin-sim-1.0,tool_timeout,tool_use,P0,7,42085,15114,1065,Agent Tools,#agent-tools,Tool `search_code` timed out after 114s on task TASK-0078
+AF-00168,run_7573,TASK-0026,devin-sim-1.1,test_fail,evaluation,P0,2,3159,1446,7523,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0026: 2 tests red after agent done
+AF-00169,run_8113,TASK-0101,devin-sim-1.0,wrong_file,retrieval,P1,9,6309,2083,4670,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0101; needed README.md
+AF-00171,run_6707,TASK-0161,devin-sim-1.0,wrong_edit,codegen,P0,6,19420,5782,3477,Codegen Quality,#agent-codegen,Wrong edit on pkg/utils.ts for task TASK-0161; expected change in src/db.py
+AF-00172,run_7351,TASK-0008,devin-sim-1.0,hallucinated_api,codegen,P0,4,13719,21122,7228,Codegen Quality,#agent-codegen,Hallucinated API `fake_38` imported in tests/test_api.py on task TASK-0008
+AF-00173,run_8511,TASK-0009,devin-sim-1.1,hallucinated_api,codegen,P0,4,7177,29025,4302,Codegen Quality,#agent-codegen,Hallucinated API `fake_5` imported in pkg/utils.ts on task TASK-0009
+AF-00174,run_9717,TASK-0183,devin-sim-0.9,tool_error,tool_use,P0,11,14117,31755,1555,Agent Tools,#agent-tools,Tool `browser` failed on task TASK-0183: ENOENT
+AF-00175,run_8469,TASK-0057,devin-sim-0.9,wrong_file,retrieval,P1,0,43920,24954,6745,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0057; needed src/app.py
+AF-00176,run_9089,TASK-0188,devin-sim-0.9,hallucinated_api,codegen,P0,4,43736,17798,5653,Codegen Quality,#agent-codegen,Hallucinated API `fake_22` imported in src/app.py on task TASK-0188
+AF-00177,run_1807,TASK-0097,devin-sim-1.1,plan_loop,planning,P1,8,3669,22944,6249,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 4 times on task TASK-0097
+AF-00178,run_2852,TASK-0089,devin-sim-0.9,plan_loop,planning,P1,8,43912,32821,1788,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 10 times on task TASK-0089
+AF-00179,run_2382,TASK-0103,devin-sim-1.1,hallucinated_api,codegen,P0,4,3037,6361,1601,Codegen Quality,#agent-codegen,Hallucinated API `fake_10` imported in pkg/utils.ts on task TASK-0103
+AF-00180,run_8204,TASK-0114,devin-sim-1.1,tool_timeout,tool_use,P0,7,27876,26249,6919,Agent Tools,#agent-tools,Tool `apply_patch` timed out after 129s on task TASK-0114
+AF-00181,run_9510,TASK-0189,devin-sim-1.1,context_overflow,retrieval,P1,3,17148,13360,6177,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0189
+AF-00182,run_4912,TASK-0108,devin-sim-1.1,tool_timeout,tool_use,P0,7,10443,30821,5789,Agent Tools,#agent-tools,Tool `apply_patch` timed out after 57s on task TASK-0108
+AF-00184,run_6336,TASK-0198,devin-sim-0.9,wrong_edit,codegen,P0,6,10412,28927,5118,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0198; expected change in tests/test_api.py
+AF-00185,run_1542,TASK-0011,devin-sim-1.1,context_overflow,retrieval,P1,3,37035,28926,5203,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0011
+AF-00186,run_4128,TASK-0156,devin-sim-1.0,plan_loop,planning,P1,8,29881,31232,5391,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 5 times on task TASK-0156
+AF-00188,run_7591,TASK-0070,devin-sim-0.9,plan_loop,planning,P1,8,25432,4873,842,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 11 times on task TASK-0070
+AF-00190,run_4441,TASK-0150,devin-sim-0.9,tool_timeout,tool_use,P0,7,31877,22234,6642,Agent Tools,#agent-tools,Tool `apply_patch` timed out after 52s on task TASK-0150
+AF-00191,run_2854,TASK-0030,devin-sim-1.0,plan_loop,planning,P1,8,19883,32912,2250,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 10 times on task TASK-0030
+AF-00192,run_9188,TASK-0068,devin-sim-1.1,wrong_edit,codegen,P0,6,8025,12896,1509,Codegen Quality,#agent-codegen,Wrong edit on src/app.py for task TASK-0068; expected change in src/app.py
+AF-00193,run_5853,TASK-0073,devin-sim-1.1,wrong_edit,codegen,P0,6,2844,37235,2951,Codegen Quality,#agent-codegen,Wrong edit on src/app.py for task TASK-0073; expected change in tests/test_api.py
+AF-00194,run_8490,TASK-0126,devin-sim-1.1,test_fail,evaluation,P0,2,22791,31762,2902,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0126: 5 tests red after agent done
+AF-00195,run_5061,TASK-0152,devin-sim-1.0,test_fail,evaluation,P0,2,34403,22310,5158,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0152: 4 tests red after agent done
+AF-00196,run_7010,TASK-0197,devin-sim-1.1,permission_denied,tool_use,P1,1,5510,35651,1324,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0197
+AF-00197,run_9949,TASK-0026,devin-sim-1.0,hallucinated_api,codegen,P0,4,27734,12203,1762,Codegen Quality,#agent-codegen,Hallucinated API `fake_25` imported in README.md on task TASK-0026
+AF-00198,run_1028,TASK-0045,devin-sim-1.1,tool_timeout,tool_use,P0,7,30258,8080,5931,Agent Tools,#agent-tools,Tool `read_file` timed out after 172s on task TASK-0045
+AF-00199,run_9991,TASK-0045,devin-sim-1.1,tool_timeout,tool_use,P0,7,19028,9792,7684,Agent Tools,#agent-tools,Tool `search_code` timed out after 166s on task TASK-0045
+AF-00200,run_7979,TASK-0069,devin-sim-1.1,wrong_edit,codegen,P0,6,27451,30988,4651,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0069; expected change in src/db.py
+AF-00201,run_8945,TASK-0147,devin-sim-0.9,hallucinated_api,codegen,P0,4,9555,8715,7185,Codegen Quality,#agent-codegen,Hallucinated API `fake_23` imported in pkg/utils.ts on task TASK-0147
+AF-00202,run_3128,TASK-0146,devin-sim-0.9,wrong_file,retrieval,P1,9,7941,8222,4536,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0146; needed src/app.py
+AF-00203,run_2483,TASK-0087,devin-sim-1.0,test_fail,evaluation,P0,2,29436,16432,1982,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0087: 5 tests red after agent done
+AF-00205,run_3466,TASK-0058,devin-sim-0.9,wrong_edit,codegen,P0,6,11611,11387,1123,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0058; expected change in src/db.py
+AF-00206,run_1316,TASK-0188,devin-sim-0.9,tool_error,tool_use,P0,11,7454,31571,5132,Agent Tools,#agent-tools,Tool `run_tests` failed on task TASK-0188: ENOENT
+AF-00207,run_3048,TASK-0156,devin-sim-1.0,test_fail,evaluation,P0,2,2464,34401,6946,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0156: 2 tests red after agent done
+AF-00208,run_9445,TASK-0061,devin-sim-0.9,wrong_file,retrieval,P1,9,32831,39021,3557,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0061; needed tests/test_api.py
+AF-00209,run_3590,TASK-0175,devin-sim-1.0,tool_error,tool_use,P0,10,5479,39477,1944,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0175: unexpected empty stdout
+AF-00210,run_9217,TASK-0101,devin-sim-1.1,hallucinated_api,codegen,P0,4,11253,31084,5905,Codegen Quality,#agent-codegen,Hallucinated API `fake_16` imported in tests/test_api.py on task TASK-0101
+AF-00211,run_7495,TASK-0135,devin-sim-1.1,wrong_edit,codegen,P0,6,41320,6691,7874,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0135; expected change in README.md
+AF-00212,run_4710,TASK-0071,devin-sim-1.0,hallucinated_api,codegen,P0,4,39424,4344,2308,Codegen Quality,#agent-codegen,Hallucinated API `fake_39` imported in README.md on task TASK-0071
+AF-00213,run_7930,TASK-0157,devin-sim-0.9,wrong_file,retrieval,P1,9,15291,9798,4870,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0157; needed README.md
+AF-00214,run_6071,TASK-0132,devin-sim-1.0,wrong_edit,codegen,P0,6,22403,19236,488,Codegen Quality,#agent-codegen,Wrong edit on pkg/utils.ts for task TASK-0132; expected change in pkg/utils.ts
+AF-00215,run_1457,TASK-0070,devin-sim-1.0,test_fail,evaluation,P0,2,33786,21784,2098,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0070: 3 tests red after agent done
+AF-00216,run_8012,TASK-0173,devin-sim-1.1,wrong_file,retrieval,P1,9,11207,31923,1884,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0173; needed README.md
+AF-00218,run_6206,TASK-0128,devin-sim-0.9,tool_error,tool_use,P0,11,6518,10892,7780,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0128: rate limited
+AF-00219,run_1809,TASK-0180,devin-sim-0.9,tool_timeout,tool_use,P0,7,5580,15526,616,Agent Tools,#agent-tools,Tool `search_code` timed out after 154s on task TASK-0180
+AF-00220,run_7968,TASK-0197,devin-sim-0.9,tool_error,tool_use,P0,11,28464,16668,7063,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0197: exit_code=1
+AF-00222,run_6811,TASK-0084,devin-sim-1.1,wrong_edit,codegen,P0,6,39689,3570,7058,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0084; expected change in src/db.py
+AF-00223,run_9862,TASK-0042,devin-sim-1.0,plan_loop,planning,P1,8,11342,11948,2746,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 5 times on task TASK-0042
+AF-00224,run_6556,TASK-0057,devin-sim-1.1,wrong_file,retrieval,P1,9,25268,27462,4894,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0057; needed README.md
+AF-00225,run_8491,TASK-0150,devin-sim-1.1,tool_error,tool_use,P0,11,34739,9863,6771,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0150: JSON schema mismatch
+AF-00226,run_7492,TASK-0093,devin-sim-1.1,permission_denied,tool_use,P1,1,41854,19926,7673,Agent Tools,#agent-tools,Permission denied for `run_tests` under sandbox on task TASK-0093
+AF-00227,run_5631,TASK-0128,devin-sim-1.1,wrong_file,retrieval,P1,9,15202,19993,4481,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0128; needed README.md
+AF-00229,run_9700,TASK-0108,devin-sim-0.9,plan_loop,planning,P1,8,18196,25252,1602,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 11 times on task TASK-0108
+AF-00230,run_9499,TASK-0079,devin-sim-1.0,hallucinated_api,codegen,P0,4,7206,30365,3962,Codegen Quality,#agent-codegen,Hallucinated API `fake_6` imported in src/db.py on task TASK-0079
+AF-00231,run_6748,TASK-0072,devin-sim-1.0,permission_denied,tool_use,P1,1,33835,39744,120,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0072
+AF-00232,run_4411,TASK-0022,devin-sim-1.0,flaky_eval,evaluation,P2,5,30133,33397,1837,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0022; rerun passed
+AF-00233,run_9644,TASK-0187,devin-sim-0.9,hallucinated_api,codegen,P0,4,1891,13173,5113,Codegen Quality,#agent-codegen,Hallucinated API `fake_36` imported in src/db.py on task TASK-0187
+AF-00234,run_8268,TASK-0017,devin-sim-1.0,wrong_file,retrieval,P1,0,19198,13561,4243,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/app.py for task TASK-0017; needed tests/test_api.py
+AF-00235,run_9861,TASK-0086,devin-sim-1.0,tool_timeout,tool_use,P0,7,8122,1335,7809,Agent Tools,#agent-tools,Tool `read_file` timed out after 96s on task TASK-0086
+AF-00236,run_9307,TASK-0023,devin-sim-1.0,hallucinated_api,codegen,P0,4,36271,1358,226,Codegen Quality,#agent-codegen,Hallucinated API `fake_27` imported in src/db.py on task TASK-0023
+AF-00239,run_3019,TASK-0190,devin-sim-1.1,flaky_eval,evaluation,P2,5,2259,4640,2850,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0190; rerun passed
+AF-00240,run_7989,TASK-0142,devin-sim-1.0,test_fail,evaluation,P0,2,36511,9253,5708,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0142: 2 tests red after agent done
+AF-00241,run_3012,TASK-0021,devin-sim-1.0,tool_error,tool_use,P0,10,20579,6913,3340,Agent Tools,#agent-tools,Tool `browser` failed on task TASK-0021: unexpected empty stdout
+AF-00242,run_1160,TASK-0036,devin-sim-0.9,tool_error,tool_use,P0,11,41638,20974,7617,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0036: rate limited
+AF-00243,run_5952,TASK-0003,devin-sim-1.1,wrong_file,retrieval,P1,9,3701,3134,6805,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0003; needed README.md
+AF-00244,run_7657,TASK-0123,devin-sim-1.1,tool_error,tool_use,P0,11,3560,28263,5851,Agent Tools,#agent-tools,Tool `browser` failed on task TASK-0123: JSON schema mismatch
+AF-00245,run_7597,TASK-0169,devin-sim-0.9,tool_timeout,tool_use,P0,7,16730,38814,1439,Agent Tools,#agent-tools,Tool `run_tests` timed out after 111s on task TASK-0169
+AF-00246,run_8735,TASK-0044,devin-sim-1.0,hallucinated_api,codegen,P0,4,17143,8392,6821,Codegen Quality,#agent-codegen,Hallucinated API `fake_29` imported in tests/test_api.py on task TASK-0044
+AF-00247,run_9884,TASK-0049,devin-sim-1.0,plan_loop,planning,P1,8,6946,18309,752,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 8 times on task TASK-0049
+AF-00248,run_3565,TASK-0135,devin-sim-1.0,context_overflow,retrieval,P1,3,15210,1509,6773,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0135
+AF-00249,run_2042,TASK-0104,devin-sim-1.0,plan_loop,planning,P1,8,39852,27734,3939,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 4 times on task TASK-0104
+AF-00250,run_2257,TASK-0029,devin-sim-0.9,wrong_edit,codegen,P0,6,19960,27755,3344,Codegen Quality,#agent-codegen,Wrong edit on src/app.py for task TASK-0029; expected change in src/app.py
+AF-00251,run_6861,TASK-0104,devin-sim-1.1,wrong_file,retrieval,P1,0,5068,16826,159,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0104; needed tests/test_api.py
+AF-00252,run_5773,TASK-0050,devin-sim-0.9,test_fail,evaluation,P0,2,26789,6224,223,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0050: 1 tests red after agent done
+AF-00253,run_9480,TASK-0103,devin-sim-0.9,context_overflow,retrieval,P1,3,1197,39206,4830,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0103
+AF-00254,run_9828,TASK-0153,devin-sim-1.1,wrong_edit,codegen,P0,6,2097,14974,3587,Codegen Quality,#agent-codegen,Wrong edit on src/db.py for task TASK-0153; expected change in README.md
+AF-00256,run_9867,TASK-0031,devin-sim-0.9,test_fail,evaluation,P0,2,35535,20410,414,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0031: 1 tests red after agent done
+AF-00257,run_8927,TASK-0110,devin-sim-1.0,tool_error,tool_use,P0,10,32726,34451,1348,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0110: unexpected empty stdout
+AF-00259,run_4354,TASK-0081,devin-sim-0.9,tool_error,tool_use,P0,10,22891,14531,3234,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0081: unexpected empty stdout
+AF-00260,run_3392,TASK-0061,devin-sim-0.9,hallucinated_api,codegen,P0,4,2079,36053,3462,Codegen Quality,#agent-codegen,Hallucinated API `fake_4` imported in tests/test_api.py on task TASK-0061
+AF-00261,run_4095,TASK-0148,devin-sim-0.9,hallucinated_api,codegen,P0,4,13490,32374,7256,Codegen Quality,#agent-codegen,Hallucinated API `fake_38` imported in tests/test_api.py on task TASK-0148
+AF-00262,run_5740,TASK-0046,devin-sim-0.9,flaky_eval,evaluation,P2,5,5206,21007,6611,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0046; rerun passed
+AF-00263,run_3329,TASK-0156,devin-sim-0.9,wrong_file,retrieval,P1,9,42526,4775,6087,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0156; needed README.md
+AF-00264,run_4763,TASK-0067,devin-sim-1.0,wrong_edit,codegen,P0,6,44113,13890,2766,Codegen Quality,#agent-codegen,Wrong edit on pkg/utils.ts for task TASK-0067; expected change in src/app.py
+AF-00265,run_4160,TASK-0066,devin-sim-1.1,hallucinated_api,codegen,P0,4,2212,20416,6400,Codegen Quality,#agent-codegen,Hallucinated API `fake_12` imported in README.md on task TASK-0066
+AF-00266,run_2528,TASK-0186,devin-sim-1.0,wrong_file,retrieval,P1,9,5658,30791,5728,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/app.py for task TASK-0186; needed README.md
+AF-00267,run_1326,TASK-0153,devin-sim-0.9,permission_denied,tool_use,P1,1,12590,26421,1110,Agent Tools,#agent-tools,Permission denied for `read_file` under sandbox on task TASK-0153
+AF-00268,run_7766,TASK-0134,devin-sim-0.9,tool_error,tool_use,P0,11,44052,16860,6821,Agent Tools,#agent-tools,Tool `search_code` failed on task TASK-0134: rate limited
+AF-00269,run_2665,TASK-0132,devin-sim-0.9,tool_error,tool_use,P0,11,38777,35802,7338,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0132: rate limited
+AF-00270,run_1447,TASK-0151,devin-sim-0.9,test_fail,evaluation,P0,2,34551,14401,4886,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0151: 2 tests red after agent done
+AF-00271,run_5470,TASK-0110,devin-sim-1.1,wrong_file,retrieval,P1,0,26106,33606,1369,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0110; needed pkg/utils.ts
+AF-00273,run_5609,TASK-0144,devin-sim-0.9,hallucinated_api,codegen,P0,4,11783,3257,5320,Codegen Quality,#agent-codegen,Hallucinated API `fake_32` imported in src/app.py on task TASK-0144
+AF-00274,run_6288,TASK-0024,devin-sim-1.0,hallucinated_api,codegen,P0,4,32369,19894,3569,Codegen Quality,#agent-codegen,Hallucinated API `fake_8` imported in pkg/utils.ts on task TASK-0024
+AF-00275,run_5340,TASK-0032,devin-sim-1.1,test_fail,evaluation,P0,2,41521,36877,747,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0032: 3 tests red after agent done
+AF-00276,run_5071,TASK-0023,devin-sim-1.1,permission_denied,tool_use,P1,1,18844,12655,1560,Agent Tools,#agent-tools,Permission denied for `run_tests` under sandbox on task TASK-0023
+AF-00277,run_6882,TASK-0179,devin-sim-0.9,wrong_file,retrieval,P1,0,15387,23742,5260,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0179; needed tests/test_api.py
+AF-00278,run_3881,TASK-0019,devin-sim-1.1,test_fail,evaluation,P0,2,16701,34841,4320,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0019: 4 tests red after agent done
+AF-00279,run_2772,TASK-0060,devin-sim-1.1,test_fail,evaluation,P0,2,11932,12636,5034,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0060: 5 tests red after agent done
+AF-00280,run_6287,TASK-0078,devin-sim-0.9,hallucinated_api,codegen,P0,4,43485,12325,4199,Codegen Quality,#agent-codegen,Hallucinated API `fake_31` imported in src/db.py on task TASK-0078
+AF-00281,run_9879,TASK-0182,devin-sim-1.1,tool_timeout,tool_use,P0,7,20735,1244,787,Agent Tools,#agent-tools,Tool `browser` timed out after 136s on task TASK-0182
+AF-00282,run_8823,TASK-0112,devin-sim-1.0,test_fail,evaluation,P0,2,28376,37100,4918,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0112: 1 tests red after agent done
+AF-00284,run_1842,TASK-0084,devin-sim-1.0,test_fail,evaluation,P0,2,39983,28597,6125,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0084: 3 tests red after agent done
+AF-00285,run_3768,TASK-0040,devin-sim-1.0,tool_error,tool_use,P0,11,13600,27917,364,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0040: rate limited
+AF-00286,run_7807,TASK-0145,devin-sim-0.9,tool_error,tool_use,P0,11,21329,9984,3914,Agent Tools,#agent-tools,Tool `run_tests` failed on task TASK-0145: exit_code=1
+AF-00287,run_9082,TASK-0087,devin-sim-1.0,permission_denied,tool_use,P1,1,44776,33149,676,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0087
+AF-00288,run_7875,TASK-0077,devin-sim-1.1,hallucinated_api,codegen,P0,4,22433,24810,7358,Codegen Quality,#agent-codegen,Hallucinated API `fake_12` imported in src/app.py on task TASK-0077
+AF-00290,run_7623,TASK-0084,devin-sim-1.0,wrong_file,retrieval,P1,0,4494,27745,1723,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0084; needed tests/test_api.py
+AF-00291,run_5652,TASK-0166,devin-sim-1.1,permission_denied,tool_use,P1,1,42687,11878,113,Agent Tools,#agent-tools,Permission denied for `apply_patch` under sandbox on task TASK-0166
+AF-00292,run_8993,TASK-0001,devin-sim-0.9,plan_loop,planning,P1,8,24572,34218,5893,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 3 times on task TASK-0001
+AF-00293,run_9002,TASK-0094,devin-sim-1.1,wrong_edit,codegen,P0,6,18166,6430,4598,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0094; expected change in tests/test_api.py
+AF-00294,run_7868,TASK-0189,devin-sim-0.9,permission_denied,tool_use,P1,1,37270,17033,537,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0189
+AF-00295,run_8783,TASK-0070,devin-sim-1.0,hallucinated_api,codegen,P0,4,2023,6422,6459,Codegen Quality,#agent-codegen,Hallucinated API `fake_28` imported in src/db.py on task TASK-0070
+AF-00296,run_4929,TASK-0043,devin-sim-0.9,permission_denied,tool_use,P1,1,25766,840,952,Agent Tools,#agent-tools,Permission denied for `run_tests` under sandbox on task TASK-0043
+AF-00297,run_8643,TASK-0059,devin-sim-1.0,tool_error,tool_use,P0,11,15577,30364,6762,Agent Tools,#agent-tools,Tool `search_code` failed on task TASK-0059: ENOENT
+AF-00298,run_5535,TASK-0112,devin-sim-0.9,hallucinated_api,codegen,P0,4,17714,22432,4914,Codegen Quality,#agent-codegen,Hallucinated API `fake_38` imported in src/db.py on task TASK-0112
+AF-00299,run_5740,TASK-0045,devin-sim-1.0,wrong_file,retrieval,P1,9,33630,12247,6987,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0045; needed README.md
+AF-00300,run_9264,TASK-0107,devin-sim-1.0,hallucinated_api,codegen,P0,4,15811,4737,3148,Codegen Quality,#agent-codegen,Hallucinated API `fake_20` imported in tests/test_api.py on task TASK-0107
+AF-00301,run_7759,TASK-0195,devin-sim-1.1,wrong_edit,codegen,P0,6,37735,4328,1268,Codegen Quality,#agent-codegen,Wrong edit on src/app.py for task TASK-0195; expected change in src/app.py
+AF-00302,run_1532,TASK-0185,devin-sim-1.1,flaky_eval,evaluation,P2,5,40156,28874,7040,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0185; rerun passed
+AF-00303,run_4713,TASK-0094,devin-sim-1.0,wrong_file,retrieval,P1,9,30285,30366,3071,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0094; needed README.md
+AF-00304,run_1522,TASK-0100,devin-sim-0.9,flaky_eval,evaluation,P2,5,21795,16468,6811,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0100; rerun passed
+AF-00305,run_8185,TASK-0151,devin-sim-1.0,wrong_file,retrieval,P1,9,42612,21731,249,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0151; needed README.md
+AF-00307,run_5015,TASK-0147,devin-sim-1.1,tool_error,tool_use,P0,11,38912,1915,5800,Agent Tools,#agent-tools,Tool `browser` failed on task TASK-0147: JSON schema mismatch
+AF-00308,run_4360,TASK-0104,devin-sim-1.1,hallucinated_api,codegen,P0,4,42497,15577,4065,Codegen Quality,#agent-codegen,Hallucinated API `fake_6` imported in src/db.py on task TASK-0104
+AF-00309,run_7951,TASK-0047,devin-sim-1.1,flaky_eval,evaluation,P2,5,36161,23152,931,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0047; rerun passed
+AF-00310,run_8952,TASK-0122,devin-sim-1.0,flaky_eval,evaluation,P2,5,23591,39663,4440,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0122; rerun passed
+AF-00311,run_9553,TASK-0043,devin-sim-1.0,context_overflow,retrieval,P1,3,37345,28793,2253,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0043
+AF-00312,run_5162,TASK-0011,devin-sim-1.1,permission_denied,tool_use,P1,1,19005,34948,999,Agent Tools,#agent-tools,Permission denied for `run_tests` under sandbox on task TASK-0011
+AF-00313,run_5936,TASK-0020,devin-sim-1.1,wrong_edit,codegen,P0,6,9837,14383,1347,Codegen Quality,#agent-codegen,Wrong edit on src/db.py for task TASK-0020; expected change in src/db.py
+AF-00314,run_9219,TASK-0113,devin-sim-0.9,hallucinated_api,codegen,P0,4,40631,37921,6641,Codegen Quality,#agent-codegen,Hallucinated API `fake_36` imported in src/db.py on task TASK-0113
+AF-00315,run_9621,TASK-0126,devin-sim-1.1,wrong_edit,codegen,P0,6,26435,7396,6262,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0126; expected change in README.md
+AF-00316,run_4057,TASK-0076,devin-sim-1.1,tool_timeout,tool_use,P0,7,11392,5944,4243,Agent Tools,#agent-tools,Tool `read_file` timed out after 77s on task TASK-0076
+AF-00317,run_5889,TASK-0075,devin-sim-0.9,permission_denied,tool_use,P1,1,22567,4808,5167,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0075
+AF-00318,run_5173,TASK-0190,devin-sim-1.1,plan_loop,planning,P1,8,1588,32725,4960,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 5 times on task TASK-0190
+AF-00320,run_5906,TASK-0199,devin-sim-0.9,tool_error,tool_use,P0,11,27972,10833,5588,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0199: JSON schema mismatch
+AF-00321,run_1690,TASK-0171,devin-sim-1.1,permission_denied,tool_use,P1,1,8919,14435,80,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0171
+AF-00322,run_7908,TASK-0089,devin-sim-1.0,context_overflow,retrieval,P1,3,40212,31318,5237,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0089
+AF-00324,run_8233,TASK-0104,devin-sim-0.9,context_overflow,retrieval,P1,3,35439,26809,460,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0104
+AF-00325,run_2216,TASK-0061,devin-sim-1.0,hallucinated_api,codegen,P0,4,13629,8300,3042,Codegen Quality,#agent-codegen,Hallucinated API `fake_13` imported in pkg/utils.ts on task TASK-0061
+AF-00326,run_6257,TASK-0112,devin-sim-1.1,permission_denied,tool_use,P1,1,40547,23062,1236,Agent Tools,#agent-tools,Permission denied for `search_code` under sandbox on task TASK-0112
+AF-00327,run_6298,TASK-0143,devin-sim-1.0,test_fail,evaluation,P0,2,37532,35566,4370,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0143: 2 tests red after agent done
+AF-00328,run_4399,TASK-0140,devin-sim-0.9,context_overflow,retrieval,P1,3,32150,28806,6617,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0140
+AF-00329,run_9300,TASK-0198,devin-sim-1.1,plan_loop,planning,P1,8,423,26750,1400,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 9 times on task TASK-0198
+AF-00330,run_9198,TASK-0014,devin-sim-1.1,permission_denied,tool_use,P1,1,9549,16079,3302,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0014
+AF-00331,run_6088,TASK-0107,devin-sim-0.9,wrong_file,retrieval,P1,9,8407,19918,4526,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0107; needed src/db.py
+AF-00332,run_6101,TASK-0078,devin-sim-1.0,permission_denied,tool_use,P1,1,12976,16246,4007,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0078
+AF-00333,run_1593,TASK-0062,devin-sim-1.0,test_fail,evaluation,P0,2,29510,32122,4683,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0062: 6 tests red after agent done
+AF-00334,run_7680,TASK-0055,devin-sim-1.1,permission_denied,tool_use,P1,1,7851,10577,3913,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0055
+AF-00335,run_2611,TASK-0034,devin-sim-0.9,wrong_file,retrieval,P1,0,36089,32876,4367,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0034; needed src/db.py
+AF-00336,run_7574,TASK-0188,devin-sim-1.1,tool_error,tool_use,P0,11,25268,28527,222,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0188: rate limited
+AF-00337,run_1662,TASK-0102,devin-sim-0.9,test_fail,evaluation,P0,2,13671,10361,6626,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0102: 5 tests red after agent done
+AF-00338,run_4804,TASK-0006,devin-sim-1.0,tool_timeout,tool_use,P0,7,23356,20735,7384,Agent Tools,#agent-tools,Tool `browser` timed out after 105s on task TASK-0006
+AF-00339,run_3770,TASK-0051,devin-sim-0.9,permission_denied,tool_use,P1,1,7354,16041,4166,Agent Tools,#agent-tools,Permission denied for `apply_patch` under sandbox on task TASK-0051
+AF-00341,run_7882,TASK-0141,devin-sim-1.1,wrong_edit,codegen,P0,6,16353,19216,6272,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0141; expected change in pkg/utils.ts
+AF-00342,run_7515,TASK-0042,devin-sim-1.0,tool_timeout,tool_use,P0,7,37714,4779,692,Agent Tools,#agent-tools,Tool `search_code` timed out after 178s on task TASK-0042
+AF-00343,run_5725,TASK-0176,devin-sim-1.0,wrong_file,retrieval,P1,9,29444,30168,7356,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0176; needed pkg/utils.ts
+AF-00345,run_4192,TASK-0033,devin-sim-1.0,wrong_edit,codegen,P0,6,29257,22411,4136,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0033; expected change in src/db.py
+AF-00346,run_4162,TASK-0052,devin-sim-0.9,tool_timeout,tool_use,P0,7,9905,30590,5550,Agent Tools,#agent-tools,Tool `run_tests` timed out after 148s on task TASK-0052
+AF-00347,run_1676,TASK-0137,devin-sim-1.0,wrong_edit,codegen,P0,6,33344,9344,7908,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0137; expected change in tests/test_api.py
+AF-00348,run_7932,TASK-0169,devin-sim-1.0,permission_denied,tool_use,P1,1,44920,880,3965,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0169
+AF-00349,run_7578,TASK-0013,devin-sim-1.1,context_overflow,retrieval,P1,3,8434,36189,1367,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0013
+AF-00350,run_6027,TASK-0009,devin-sim-1.0,tool_error,tool_use,P0,10,12857,30779,4793,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0009: unexpected empty stdout
+AF-00351,run_9601,TASK-0087,devin-sim-1.1,wrong_edit,codegen,P0,6,44137,37188,5925,Codegen Quality,#agent-codegen,Wrong edit on pkg/utils.ts for task TASK-0087; expected change in README.md
+AF-00352,run_5060,TASK-0093,devin-sim-1.0,tool_error,tool_use,P0,11,20933,8485,6619,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0093: rate limited
+AF-00353,run_1410,TASK-0137,devin-sim-0.9,plan_loop,planning,P1,8,35454,15538,3492,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 8 times on task TASK-0137
+AF-00354,run_1577,TASK-0088,devin-sim-0.9,wrong_file,retrieval,P1,9,34584,28898,3042,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0088; needed README.md
+AF-00355,run_9454,TASK-0076,devin-sim-1.0,context_overflow,retrieval,P1,3,29806,38311,3481,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0076
+AF-00356,run_1938,TASK-0149,devin-sim-1.0,tool_timeout,tool_use,P0,7,18785,33478,1034,Agent Tools,#agent-tools,Tool `shell` timed out after 132s on task TASK-0149
+AF-00358,run_2123,TASK-0176,devin-sim-0.9,tool_timeout,tool_use,P0,7,8923,4195,2551,Agent Tools,#agent-tools,Tool `read_file` timed out after 90s on task TASK-0176
+AF-00359,run_4581,TASK-0062,devin-sim-0.9,wrong_file,retrieval,P1,0,31877,5510,1589,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0062; needed tests/test_api.py
+AF-00360,run_4527,TASK-0176,devin-sim-1.1,tool_timeout,tool_use,P0,7,18284,8558,6954,Agent Tools,#agent-tools,Tool `browser` timed out after 121s on task TASK-0176
+AF-00361,run_5339,TASK-0112,devin-sim-1.0,context_overflow,retrieval,P1,3,30076,26126,2429,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0112
+AF-00362,run_5650,TASK-0118,devin-sim-1.0,flaky_eval,evaluation,P2,5,7027,27103,989,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0118; rerun passed
+AF-00363,run_8002,TASK-0066,devin-sim-1.1,test_fail,evaluation,P0,2,25048,795,6995,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0066: 1 tests red after agent done
+AF-00364,run_5274,TASK-0025,devin-sim-1.0,tool_timeout,tool_use,P0,7,15539,28042,4139,Agent Tools,#agent-tools,Tool `search_code` timed out after 118s on task TASK-0025
+AF-00365,run_7639,TASK-0115,devin-sim-0.9,wrong_file,retrieval,P1,0,32087,3892,7318,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0115; needed tests/test_api.py
+AF-00366,run_6974,TASK-0131,devin-sim-0.9,wrong_edit,codegen,P0,6,33548,17021,1046,Codegen Quality,#agent-codegen,Wrong edit on src/app.py for task TASK-0131; expected change in pkg/utils.ts
+AF-00367,run_2690,TASK-0108,devin-sim-0.9,hallucinated_api,codegen,P0,4,21189,36578,6375,Codegen Quality,#agent-codegen,Hallucinated API `fake_37` imported in src/app.py on task TASK-0108
+AF-00368,run_2318,TASK-0040,devin-sim-1.1,wrong_file,retrieval,P1,9,29585,38806,7296,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0040; needed src/app.py
+AF-00369,run_2429,TASK-0148,devin-sim-1.0,tool_timeout,tool_use,P0,7,44664,7741,2079,Agent Tools,#agent-tools,Tool `run_tests` timed out after 111s on task TASK-0148
+AF-00370,run_2748,TASK-0040,devin-sim-1.0,test_fail,evaluation,P0,2,30666,28545,1782,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0040: 4 tests red after agent done
+AF-00371,run_2732,TASK-0122,devin-sim-0.9,plan_loop,planning,P1,8,33597,10031,4004,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 8 times on task TASK-0122
+AF-00372,run_2261,TASK-0192,devin-sim-0.9,tool_error,tool_use,P0,11,41139,22183,6942,Agent Tools,#agent-tools,Tool `run_tests` failed on task TASK-0192: ENOENT
+AF-00373,run_6572,TASK-0010,devin-sim-1.1,wrong_file,retrieval,P1,9,28880,23966,3765,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0010; needed README.md
+AF-00375,run_9532,TASK-0177,devin-sim-0.9,hallucinated_api,codegen,P0,4,4301,23499,2642,Codegen Quality,#agent-codegen,Hallucinated API `fake_11` imported in README.md on task TASK-0177
+AF-00376,run_3827,TASK-0047,devin-sim-1.0,test_fail,evaluation,P0,2,6529,15884,2172,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0047: 1 tests red after agent done
+AF-00377,run_3284,TASK-0172,devin-sim-1.0,permission_denied,tool_use,P1,1,10508,6419,7883,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0172
+AF-00378,run_4417,TASK-0141,devin-sim-0.9,tool_timeout,tool_use,P0,7,41607,27083,6129,Agent Tools,#agent-tools,Tool `search_code` timed out after 75s on task TASK-0141
+AF-00379,run_9267,TASK-0090,devin-sim-1.1,test_fail,evaluation,P0,2,11340,8662,7098,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0090: 3 tests red after agent done
+AF-00380,run_6555,TASK-0020,devin-sim-0.9,test_fail,evaluation,P0,2,6994,33829,1763,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0020: 7 tests red after agent done
+AF-00381,run_4364,TASK-0054,devin-sim-0.9,wrong_file,retrieval,P1,0,20182,36600,3307,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0054; needed pkg/utils.ts
+AF-00382,run_8341,TASK-0037,devin-sim-1.0,context_overflow,retrieval,P1,3,32615,4313,6959,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0037
+AF-00383,run_2997,TASK-0181,devin-sim-0.9,tool_error,tool_use,P0,10,5303,10363,5291,Agent Tools,#agent-tools,Tool `run_tests` failed on task TASK-0181: unexpected empty stdout
+AF-00384,run_5920,TASK-0156,devin-sim-1.1,hallucinated_api,codegen,P0,4,41375,15929,7004,Codegen Quality,#agent-codegen,Hallucinated API `fake_9` imported in README.md on task TASK-0156
+AF-00385,run_1751,TASK-0183,devin-sim-0.9,tool_timeout,tool_use,P0,7,17684,24946,2098,Agent Tools,#agent-tools,Tool `read_file` timed out after 49s on task TASK-0183
+AF-00386,run_6767,TASK-0034,devin-sim-0.9,tool_timeout,tool_use,P0,7,30485,23396,2685,Agent Tools,#agent-tools,Tool `browser` timed out after 38s on task TASK-0034
+AF-00387,run_7399,TASK-0129,devin-sim-1.0,plan_loop,planning,P1,8,29608,684,3637,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 6 times on task TASK-0129
+AF-00389,run_7199,TASK-0091,devin-sim-1.1,plan_loop,planning,P1,8,42488,5417,3443,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 8 times on task TASK-0091
+AF-00390,run_8586,TASK-0180,devin-sim-1.0,wrong_edit,codegen,P0,6,2745,3314,6226,Codegen Quality,#agent-codegen,Wrong edit on src/app.py for task TASK-0180; expected change in README.md
+AF-00392,run_8264,TASK-0030,devin-sim-0.9,plan_loop,planning,P1,8,17935,7852,3888,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 6 times on task TASK-0030
+AF-00393,run_2083,TASK-0010,devin-sim-1.1,hallucinated_api,codegen,P0,4,42479,6131,485,Codegen Quality,#agent-codegen,Hallucinated API `fake_19` imported in pkg/utils.ts on task TASK-0010
+AF-00394,run_8219,TASK-0016,devin-sim-1.0,plan_loop,planning,P1,8,13519,39470,5285,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 3 times on task TASK-0016
+AF-00395,run_7642,TASK-0035,devin-sim-1.0,context_overflow,retrieval,P1,3,31462,672,345,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0035
+AF-00396,run_9916,TASK-0125,devin-sim-0.9,wrong_file,retrieval,P1,9,42283,29216,1211,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0125; needed src/db.py
+AF-00397,run_5378,TASK-0029,devin-sim-1.1,permission_denied,tool_use,P1,1,9887,26091,6091,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0029
+AF-00398,run_3787,TASK-0052,devin-sim-1.1,hallucinated_api,codegen,P0,4,36611,36708,5945,Codegen Quality,#agent-codegen,Hallucinated API `fake_23` imported in tests/test_api.py on task TASK-0052
+AF-00400,run_6497,TASK-0194,devin-sim-0.9,plan_loop,planning,P1,8,36842,11583,646,Agent Planning,#agent-planning,Planning loop: repeated step `propose_patch` 6 times on task TASK-0194
+AF-00401,run_8093,TASK-0167,devin-sim-1.1,hallucinated_api,codegen,P0,4,44163,27248,3753,Codegen Quality,#agent-codegen,Hallucinated API `fake_12` imported in tests/test_api.py on task TASK-0167
+AF-00402,run_4297,TASK-0059,devin-sim-0.9,tool_timeout,tool_use,P0,7,23240,6988,172,Agent Tools,#agent-tools,Tool `run_tests` timed out after 95s on task TASK-0059
+AF-00403,run_9514,TASK-0090,devin-sim-1.0,tool_timeout,tool_use,P0,7,32153,36806,6304,Agent Tools,#agent-tools,Tool `browser` timed out after 83s on task TASK-0090
+AF-00404,run_3715,TASK-0027,devin-sim-1.0,wrong_edit,codegen,P0,6,5653,38868,4119,Codegen Quality,#agent-codegen,Wrong edit on pkg/utils.ts for task TASK-0027; expected change in tests/test_api.py
+AF-00405,run_8287,TASK-0083,devin-sim-0.9,wrong_file,retrieval,P1,0,12469,22830,1599,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0083; needed tests/test_api.py
+AF-00406,run_1574,TASK-0001,devin-sim-0.9,tool_error,tool_use,P0,11,22571,7956,7828,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0001: ENOENT
+AF-00407,run_7210,TASK-0069,devin-sim-1.1,plan_loop,planning,P1,8,25679,28312,4462,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 8 times on task TASK-0069
+AF-00409,run_4899,TASK-0038,devin-sim-1.0,tool_timeout,tool_use,P0,7,16002,24996,5777,Agent Tools,#agent-tools,Tool `browser` timed out after 50s on task TASK-0038
+AF-00410,run_5472,TASK-0116,devin-sim-1.1,plan_loop,planning,P1,8,21669,5725,260,Agent Planning,#agent-planning,Planning loop: repeated step `fix_imports` 11 times on task TASK-0116
+AF-00411,run_1426,TASK-0188,devin-sim-1.1,tool_timeout,tool_use,P0,7,2972,8633,252,Agent Tools,#agent-tools,Tool `apply_patch` timed out after 160s on task TASK-0188
+AF-00412,run_6549,TASK-0120,devin-sim-1.0,test_fail,evaluation,P0,2,13276,19677,558,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0120: 4 tests red after agent done
+AF-00413,run_4905,TASK-0147,devin-sim-1.1,tool_timeout,tool_use,P0,7,31904,6100,6420,Agent Tools,#agent-tools,Tool `browser` timed out after 148s on task TASK-0147
+AF-00414,run_3007,TASK-0121,devin-sim-0.9,wrong_file,retrieval,P1,0,42497,19576,2236,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0121; needed pkg/utils.ts
+AF-00415,run_8947,TASK-0006,devin-sim-1.1,context_overflow,retrieval,P1,3,13296,36155,4190,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0006
+AF-00416,run_7046,TASK-0068,devin-sim-1.1,tool_timeout,tool_use,P0,7,35839,5917,4737,Agent Tools,#agent-tools,Tool `search_code` timed out after 58s on task TASK-0068
+AF-00417,run_3960,TASK-0154,devin-sim-0.9,permission_denied,tool_use,P1,1,22398,12332,2882,Agent Tools,#agent-tools,Permission denied for `read_file` under sandbox on task TASK-0154
+AF-00418,run_4115,TASK-0112,devin-sim-0.9,wrong_file,retrieval,P1,0,26414,34617,4791,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file tests/test_api.py for task TASK-0112; needed tests/test_api.py
+AF-00419,run_4968,TASK-0063,devin-sim-0.9,tool_timeout,tool_use,P0,7,40193,21351,338,Agent Tools,#agent-tools,Tool `search_code` timed out after 79s on task TASK-0063
+AF-00420,run_9237,TASK-0171,devin-sim-1.0,permission_denied,tool_use,P1,1,20580,12236,7636,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0171
+AF-00421,run_7166,TASK-0058,devin-sim-1.1,tool_error,tool_use,P0,11,24794,37584,7559,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0058: rate limited
+AF-00422,run_1255,TASK-0088,devin-sim-0.9,wrong_file,retrieval,P1,0,33371,34596,7419,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0088; needed pkg/utils.ts
+AF-00423,run_8508,TASK-0015,devin-sim-1.0,permission_denied,tool_use,P1,1,23649,20165,7262,Agent Tools,#agent-tools,Permission denied for `search_code` under sandbox on task TASK-0015
+AF-00424,run_1907,TASK-0175,devin-sim-1.1,tool_error,tool_use,P0,11,29716,39905,1115,Agent Tools,#agent-tools,Tool `search_code` failed on task TASK-0175: JSON schema mismatch
+AF-00426,run_7097,TASK-0100,devin-sim-0.9,permission_denied,tool_use,P1,1,39283,35199,5551,Agent Tools,#agent-tools,Permission denied for `apply_patch` under sandbox on task TASK-0100
+AF-00427,run_7726,TASK-0086,devin-sim-0.9,flaky_eval,evaluation,P2,5,6968,22696,7922,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0086; rerun passed
+AF-00428,run_1423,TASK-0089,devin-sim-0.9,hallucinated_api,codegen,P0,4,39702,14892,859,Codegen Quality,#agent-codegen,Hallucinated API `fake_13` imported in tests/test_api.py on task TASK-0089
+AF-00429,run_1334,TASK-0030,devin-sim-1.1,permission_denied,tool_use,P1,1,36610,22590,5137,Agent Tools,#agent-tools,Permission denied for `apply_patch` under sandbox on task TASK-0030
+AF-00430,run_1277,TASK-0006,devin-sim-0.9,tool_error,tool_use,P0,10,3734,31777,2097,Agent Tools,#agent-tools,Tool `shell` failed on task TASK-0006: unexpected empty stdout
+AF-00431,run_1634,TASK-0094,devin-sim-1.0,test_fail,evaluation,P0,2,17639,12399,3891,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0094: 6 tests red after agent done
+AF-00432,run_4375,TASK-0158,devin-sim-1.0,hallucinated_api,codegen,P0,4,31066,17577,6462,Codegen Quality,#agent-codegen,Hallucinated API `fake_31` imported in pkg/utils.ts on task TASK-0158
+AF-00433,run_1730,TASK-0086,devin-sim-1.1,permission_denied,tool_use,P1,1,40692,22737,4400,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0086
+AF-00435,run_4059,TASK-0106,devin-sim-1.0,permission_denied,tool_use,P1,1,18846,34240,7208,Agent Tools,#agent-tools,Permission denied for `run_tests` under sandbox on task TASK-0106
+AF-00436,run_7684,TASK-0194,devin-sim-1.0,test_fail,evaluation,P0,2,19434,32492,4910,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0194: 6 tests red after agent done
+AF-00437,run_5011,TASK-0093,devin-sim-1.1,context_overflow,retrieval,P1,3,40153,30337,7335,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0093
+AF-00438,run_8575,TASK-0169,devin-sim-0.9,context_overflow,retrieval,P1,3,26889,15547,6405,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0169
+AF-00439,run_5362,TASK-0198,devin-sim-0.9,wrong_file,retrieval,P1,9,44053,1151,257,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0198; needed src/app.py
+AF-00440,run_8308,TASK-0001,devin-sim-0.9,test_fail,evaluation,P0,2,10542,12491,2764,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0001: 2 tests red after agent done
+AF-00441,run_4795,TASK-0146,devin-sim-1.0,permission_denied,tool_use,P1,1,43874,39907,1332,Agent Tools,#agent-tools,Permission denied for `run_tests` under sandbox on task TASK-0146
+AF-00443,run_9139,TASK-0185,devin-sim-1.1,wrong_file,retrieval,P1,9,8463,12085,7788,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0185; needed tests/test_api.py
+AF-00444,run_7856,TASK-0162,devin-sim-1.1,hallucinated_api,codegen,P0,4,6492,9708,2491,Codegen Quality,#agent-codegen,Hallucinated API `fake_33` imported in pkg/utils.ts on task TASK-0162
+AF-00445,run_7706,TASK-0089,devin-sim-0.9,permission_denied,tool_use,P1,1,3502,2293,6137,Agent Tools,#agent-tools,Permission denied for `read_file` under sandbox on task TASK-0089
+AF-00446,run_4513,TASK-0158,devin-sim-0.9,context_overflow,retrieval,P1,3,21892,29962,6245,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0158
+AF-00447,run_1399,TASK-0059,devin-sim-1.0,hallucinated_api,codegen,P0,4,44895,22905,6962,Codegen Quality,#agent-codegen,Hallucinated API `fake_32` imported in pkg/utils.ts on task TASK-0059
+AF-00448,run_5510,TASK-0176,devin-sim-1.1,plan_loop,planning,P1,8,10058,17886,7487,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 3 times on task TASK-0176
+AF-00449,run_6903,TASK-0001,devin-sim-1.0,plan_loop,planning,P1,8,14872,20945,4939,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 6 times on task TASK-0001
+AF-00450,run_3884,TASK-0178,devin-sim-0.9,tool_error,tool_use,P0,10,43399,20514,4993,Agent Tools,#agent-tools,Tool `browser` failed on task TASK-0178: unexpected empty stdout
+AF-00451,run_8965,TASK-0056,devin-sim-0.9,wrong_edit,codegen,P0,6,30325,36628,5159,Codegen Quality,#agent-codegen,Wrong edit on tests/test_api.py for task TASK-0056; expected change in src/app.py
+AF-00452,run_6300,TASK-0038,devin-sim-0.9,tool_timeout,tool_use,P0,7,2969,22927,6585,Agent Tools,#agent-tools,Tool `read_file` timed out after 107s on task TASK-0038
+AF-00453,run_8341,TASK-0044,devin-sim-1.0,tool_error,tool_use,P0,11,8105,17830,461,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0044: JSON schema mismatch
+AF-00454,run_3675,TASK-0151,devin-sim-1.1,context_overflow,retrieval,P1,3,9616,36474,2508,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0151
+AF-00455,run_8914,TASK-0041,devin-sim-1.0,wrong_file,retrieval,P1,0,2766,9218,1740,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/db.py for task TASK-0041; needed pkg/utils.ts
+AF-00456,run_2900,TASK-0181,devin-sim-1.0,flaky_eval,evaluation,P2,5,5960,38801,3070,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0181; rerun passed
+AF-00457,run_8115,TASK-0115,devin-sim-1.1,tool_timeout,tool_use,P0,7,39548,15244,2610,Agent Tools,#agent-tools,Tool `browser` timed out after 140s on task TASK-0115
+AF-00458,run_4830,TASK-0114,devin-sim-1.1,flaky_eval,evaluation,P2,5,22019,4077,1516,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0114; rerun passed
+AF-00460,run_1347,TASK-0048,devin-sim-1.0,wrong_file,retrieval,P1,0,33599,35392,746,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0048; needed tests/test_api.py
+AF-00461,run_3168,TASK-0084,devin-sim-1.1,wrong_edit,codegen,P0,6,36728,17841,7060,Codegen Quality,#agent-codegen,Wrong edit on pkg/utils.ts for task TASK-0084; expected change in README.md
+AF-00462,run_9079,TASK-0143,devin-sim-1.1,plan_loop,planning,P1,8,17282,29345,3312,Agent Planning,#agent-planning,Planning loop: repeated step `fix_imports` 10 times on task TASK-0143
+AF-00463,run_2337,TASK-0162,devin-sim-1.0,permission_denied,tool_use,P1,1,32559,32879,6238,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0162
+AF-00464,run_2906,TASK-0171,devin-sim-1.1,plan_loop,planning,P1,8,20270,23154,5297,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 11 times on task TASK-0171
+AF-00465,run_8145,TASK-0180,devin-sim-1.0,wrong_file,retrieval,P1,9,29113,8842,3732,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file README.md for task TASK-0180; needed pkg/utils.ts
+AF-00466,run_8749,TASK-0006,devin-sim-1.1,tool_timeout,tool_use,P0,7,34384,12728,4660,Agent Tools,#agent-tools,Tool `browser` timed out after 43s on task TASK-0006
+AF-00467,run_4354,TASK-0171,devin-sim-1.0,wrong_edit,codegen,P0,6,21754,10835,2294,Codegen Quality,#agent-codegen,Wrong edit on README.md for task TASK-0171; expected change in tests/test_api.py
+AF-00468,run_3822,TASK-0003,devin-sim-0.9,wrong_edit,codegen,P0,6,36184,2807,3432,Codegen Quality,#agent-codegen,Wrong edit on src/db.py for task TASK-0003; expected change in src/app.py
+AF-00469,run_4332,TASK-0166,devin-sim-1.1,plan_loop,planning,P1,8,18152,27387,5309,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 11 times on task TASK-0166
+AF-00470,run_1940,TASK-0094,devin-sim-1.1,permission_denied,tool_use,P1,1,29800,3856,3956,Agent Tools,#agent-tools,Permission denied for `search_code` under sandbox on task TASK-0094
+AF-00471,run_5748,TASK-0056,devin-sim-0.9,permission_denied,tool_use,P1,1,41705,14285,4983,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0056
+AF-00472,run_2070,TASK-0003,devin-sim-1.0,context_overflow,retrieval,P1,3,24575,26132,3958,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0003
+AF-00473,run_5558,TASK-0129,devin-sim-0.9,plan_loop,planning,P1,8,12435,1295,450,Agent Planning,#agent-planning,Planning loop: repeated step `gather_context` 5 times on task TASK-0129
+AF-00474,run_8564,TASK-0091,devin-sim-0.9,tool_timeout,tool_use,P0,7,39569,22780,1811,Agent Tools,#agent-tools,Tool `run_tests` timed out after 170s on task TASK-0091
+AF-00475,run_8202,TASK-0144,devin-sim-1.1,tool_error,tool_use,P0,11,28553,30856,3367,Agent Tools,#agent-tools,Tool `apply_patch` failed on task TASK-0144: rate limited
+AF-00477,run_4958,TASK-0095,devin-sim-1.1,context_overflow,retrieval,P1,3,30914,39433,367,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0095
+AF-00478,run_6472,TASK-0159,devin-sim-0.9,plan_loop,planning,P1,8,43167,35623,4091,Agent Planning,#agent-planning,Planning loop: repeated step `run_tests` 3 times on task TASK-0159
+AF-00479,run_3499,TASK-0146,devin-sim-1.1,hallucinated_api,codegen,P0,4,16630,33923,3158,Codegen Quality,#agent-codegen,Hallucinated API `fake_12` imported in README.md on task TASK-0146
+AF-00480,run_1732,TASK-0121,devin-sim-0.9,test_fail,evaluation,P0,2,21254,32496,274,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0121: 5 tests red after agent done
+AF-00481,run_3316,TASK-0135,devin-sim-0.9,permission_denied,tool_use,P1,1,27981,26934,3762,Agent Tools,#agent-tools,Permission denied for `shell` under sandbox on task TASK-0135
+AF-00482,run_4710,TASK-0074,devin-sim-0.9,tool_timeout,tool_use,P0,7,286,6644,7625,Agent Tools,#agent-tools,Tool `browser` timed out after 152s on task TASK-0074
+AF-00483,run_5172,TASK-0004,devin-sim-0.9,tool_timeout,tool_use,P0,7,43855,9458,362,Agent Tools,#agent-tools,Tool `search_code` timed out after 108s on task TASK-0004
+AF-00484,run_6969,TASK-0197,devin-sim-1.0,wrong_file,retrieval,P1,0,23310,28628,4209,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file pkg/utils.ts for task TASK-0197; needed pkg/utils.ts
+AF-00485,run_2730,TASK-0184,devin-sim-1.0,permission_denied,tool_use,P1,1,6622,29522,6491,Agent Tools,#agent-tools,Permission denied for `browser` under sandbox on task TASK-0184
+AF-00486,run_8930,TASK-0141,devin-sim-1.0,plan_loop,planning,P1,8,24706,27857,6568,Agent Planning,#agent-planning,Planning loop: repeated step `fix_imports` 7 times on task TASK-0141
+AF-00487,run_3743,TASK-0102,devin-sim-1.0,tool_timeout,tool_use,P0,7,23437,36868,4381,Agent Tools,#agent-tools,Tool `shell` timed out after 72s on task TASK-0102
+AF-00488,run_9305,TASK-0132,devin-sim-0.9,hallucinated_api,codegen,P0,4,9489,12938,4502,Codegen Quality,#agent-codegen,Hallucinated API `fake_34` imported in tests/test_api.py on task TASK-0132
+AF-00489,run_6274,TASK-0107,devin-sim-0.9,wrong_edit,codegen,P0,6,23055,28276,336,Codegen Quality,#agent-codegen,Wrong edit on pkg/utils.ts for task TASK-0107; expected change in src/app.py
+AF-00490,run_1838,TASK-0099,devin-sim-1.0,context_overflow,retrieval,P1,3,3472,37129,1525,Retrieval & Context,#agent-retrieval,Context overflow dropped instructions for task TASK-0099
+AF-00491,run_1820,TASK-0038,devin-sim-1.1,permission_denied,tool_use,P1,1,39433,34332,2397,Agent Tools,#agent-tools,Permission denied for `read_file` under sandbox on task TASK-0038
+AF-00492,run_6339,TASK-0085,devin-sim-0.9,tool_timeout,tool_use,P0,7,44510,5740,7577,Agent Tools,#agent-tools,Tool `apply_patch` timed out after 142s on task TASK-0085
+AF-00494,run_9917,TASK-0133,devin-sim-1.0,test_fail,evaluation,P0,2,32314,8280,4648,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0133: 7 tests red after agent done
+AF-00495,run_4347,TASK-0125,devin-sim-0.9,tool_error,tool_use,P0,10,26889,17920,467,Agent Tools,#agent-tools,Tool `read_file` failed on task TASK-0125: unexpected empty stdout
+AF-00496,run_1569,TASK-0042,devin-sim-1.1,wrong_file,retrieval,P1,0,21298,39852,7056,Retrieval & Context,#agent-retrieval,Retrieved irrelevant file src/app.py for task TASK-0042; needed src/db.py
+AF-00497,run_7016,TASK-0109,devin-sim-0.9,flaky_eval,evaluation,P2,5,38131,18401,5760,Eval & Regression,#agent-eval,Flaky eval harness flake on task TASK-0109; rerun passed
+AF-00498,run_3711,TASK-0027,devin-sim-1.0,hallucinated_api,codegen,P0,4,25591,7773,573,Codegen Quality,#agent-codegen,Hallucinated API `fake_37` imported in README.md on task TASK-0027
+AF-00499,run_2703,TASK-0159,devin-sim-1.1,test_fail,evaluation,P0,2,24849,2198,3428,Eval & Regression,#agent-eval,Eval gate failed on task TASK-0159: 2 tests red after agent done

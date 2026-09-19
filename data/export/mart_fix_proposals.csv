@@ -1,0 +1,458 @@
+issue_id,failure_class,severity,proposed_fix
+AF-00000,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00001,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00002,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00003,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00004,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00005,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00006,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00007,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00008,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00009,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00010,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00011,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00012,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00013,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00014,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00015,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00016,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00018,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00019,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00020,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00021,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00022,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00023,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00024,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00025,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00026,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00027,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00028,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00029,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00030,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00031,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00032,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00033,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00035,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00036,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00037,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00038,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00039,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00040,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00041,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00042,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00043,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00044,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00045,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00046,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00047,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00048,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00049,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00050,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00052,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00053,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00054,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00055,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00056,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00057,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00058,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00059,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00060,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00061,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00062,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00063,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00064,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00065,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00066,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00067,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00069,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00070,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00071,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00072,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00073,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00074,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00075,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00076,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00077,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00078,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00079,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00080,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00081,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00082,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00084,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00086,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00087,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00088,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00089,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00090,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00091,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00092,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00093,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00094,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00095,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00096,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00097,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00098,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00099,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00100,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00101,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00103,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00104,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00105,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00106,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00107,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00108,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00109,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00110,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00111,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00112,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00113,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00114,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00115,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00116,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00117,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00118,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00120,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00121,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00122,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00123,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00124,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00125,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00126,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00128,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00129,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00130,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00131,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00132,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00133,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00134,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00135,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00137,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00138,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00139,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00140,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00141,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00142,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00143,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00144,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00145,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00146,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00147,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00148,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00149,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00150,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00151,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00152,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00154,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00155,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00156,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00157,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00158,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00159,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00160,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00161,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00162,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00163,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00164,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00165,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00166,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00167,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00168,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00169,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00171,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00172,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00173,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00174,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00175,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00176,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00177,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00178,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00179,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00180,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00181,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00182,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00184,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00185,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00186,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00188,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00190,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00191,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00192,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00193,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00194,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00195,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00196,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00197,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00198,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00199,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00200,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00201,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00202,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00203,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00205,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00206,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00207,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00208,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00209,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00210,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00211,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00212,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00213,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00214,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00215,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00216,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00218,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00219,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00220,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00222,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00223,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00224,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00225,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00226,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00227,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00229,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00230,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00231,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00232,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00233,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00234,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00235,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00236,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00239,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00240,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00241,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00242,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00243,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00244,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00245,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00246,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00247,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00248,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00249,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00250,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00251,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00252,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00253,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00254,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00256,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00257,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00259,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00260,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00261,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00262,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00263,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00264,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00265,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00266,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00267,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00268,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00269,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00270,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00271,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00273,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00274,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00275,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00276,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00277,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00278,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00279,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00280,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00281,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00282,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00284,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00285,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00286,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00287,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00288,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00290,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00291,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00292,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00293,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00294,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00295,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00296,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00297,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00298,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00299,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00300,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00301,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00302,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00303,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00304,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00305,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00307,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00308,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00309,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00310,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00311,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00312,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00313,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00314,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00315,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00316,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00317,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00318,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00320,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00321,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00322,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00324,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00325,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00326,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00327,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00328,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00329,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00330,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00331,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00332,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00333,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00334,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00335,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00336,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00337,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00338,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00339,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00341,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00342,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00343,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00345,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00346,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00347,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00348,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00349,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00350,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00351,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00352,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00353,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00354,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00355,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00356,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00358,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00359,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00360,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00361,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00362,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00363,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00364,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00365,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00366,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00367,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00368,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00369,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00370,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00371,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00372,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00373,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00375,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00376,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00377,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00378,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00379,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00380,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00381,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00382,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00383,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00384,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00385,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00386,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00387,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00389,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00390,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00392,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00393,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00394,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00395,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00396,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00397,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00398,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00400,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00401,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00402,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00403,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00404,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00405,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00406,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00407,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00409,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00410,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00411,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00412,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00413,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00414,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00415,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00416,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00417,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00418,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00419,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00420,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00421,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00422,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00423,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00424,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00426,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00427,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00428,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00429,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00430,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00431,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00432,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00433,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00435,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00436,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00437,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00438,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00439,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00440,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00441,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00443,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00444,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00445,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00446,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00447,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00448,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00449,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00450,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00451,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00452,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00453,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00454,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00455,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00456,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00457,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00458,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00460,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00461,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00462,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00463,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00464,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00465,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00466,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00467,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00468,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00469,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00470,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00471,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00472,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00473,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00474,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00475,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00477,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00478,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00479,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00480,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00481,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00482,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00483,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00484,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00485,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00486,plan_loop,P1,Cap repeated planning steps; inject progress check and early-stop on loops.
+AF-00487,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00488,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00489,wrong_edit,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00490,context_overflow,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00491,permission_denied,P1,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00492,tool_timeout,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00494,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00495,tool_error,P0,Harden tool schema validation and retries; add fixture covering this tool error path.
+AF-00496,wrong_file,P1,Tighten retrieval filters and file-ranking; add grounding check before edits.
+AF-00497,flaky_eval,P2,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.
+AF-00498,hallucinated_api,P0,Add API/symbol existence checks before apply_patch; expand regression tests.
+AF-00499,test_fail,P0,Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.

@@ -1,0 +1,983 @@
+{
+  "summary": {
+    "input_issues": 500,
+    "kept_after_dedupe": 457,
+    "routed": 457,
+    "proposals": 457,
+    "by_failure_class": {
+      "tool_error": 48,
+      "wrong_file": 54,
+      "context_overflow": 39,
+      "test_fail": 43,
+      "flaky_eval": 23,
+      "wrong_edit": 37,
+      "plan_loop": 46,
+      "tool_timeout": 58,
+      "hallucinated_api": 57,
+      "permission_denied": 52
+    },
+    "by_severity": {
+      "P0": 243,
+      "P1": 191,
+      "P2": 23
+    },
+    "by_stage": {
+      "tool_use": 158,
+      "retrieval": 93,
+      "evaluation": 66,
+      "codegen": 94,
+      "planning": 46
+    }
+  },
+  "clusters": [
+    {
+      "cluster_id": 7,
+      "issue_count": 58,
+      "top_failure_classes": "tool_timeout",
+      "severities": "P0",
+      "owner_team": "Agent Tools",
+      "sample_text": "Tool `shell` timed out after 143s on task TASK-0117"
+    },
+    {
+      "cluster_id": 4,
+      "issue_count": 57,
+      "top_failure_classes": "hallucinated_api",
+      "severities": "P0",
+      "owner_team": "Codegen Quality",
+      "sample_text": "Hallucinated API `fake_36` imported in README.md on task TASK-0041"
+    },
+    {
+      "cluster_id": 1,
+      "issue_count": 52,
+      "top_failure_classes": "permission_denied",
+      "severities": "P1",
+      "owner_team": "Agent Tools",
+      "sample_text": "Permission denied for `search_code` under sandbox on task TASK-0050"
+    },
+    {
+      "cluster_id": 8,
+      "issue_count": 46,
+      "top_failure_classes": "plan_loop",
+      "severities": "P1",
+      "owner_team": "Agent Planning",
+      "sample_text": "Planning loop: repeated step `propose_patch` 4 times on task TASK-0033"
+    },
+    {
+      "cluster_id": 2,
+      "issue_count": 43,
+      "top_failure_classes": "test_fail",
+      "severities": "P0",
+      "owner_team": "Eval & Regression",
+      "sample_text": "Eval gate failed on task TASK-0065: 4 tests red after agent done"
+    },
+    {
+      "cluster_id": 3,
+      "issue_count": 39,
+      "top_failure_classes": "context_overflow",
+      "severities": "P1",
+      "owner_team": "Retrieval & Context",
+      "sample_text": "Context overflow dropped instructions for task TASK-0155"
+    },
+    {
+      "cluster_id": 6,
+      "issue_count": 37,
+      "top_failure_classes": "wrong_edit",
+      "severities": "P0",
+      "owner_team": "Codegen Quality",
+      "sample_text": "Wrong edit on src/app.py for task TASK-0136; expected change in pkg/utils.ts"
+    },
+    {
+      "cluster_id": 11,
+      "issue_count": 36,
+      "top_failure_classes": "tool_error",
+      "severities": "P0",
+      "owner_team": "Agent Tools",
+      "sample_text": "Tool `run_tests` failed on task TASK-0155: rate limited"
+    },
+    {
+      "cluster_id": 0,
+      "issue_count": 27,
+      "top_failure_classes": "wrong_file",
+      "severities": "P1",
+      "owner_team": "Retrieval & Context",
+      "sample_text": "Retrieved irrelevant file tests/test_api.py for task TASK-0026; needed tests/test_api.py"
+    },
+    {
+      "cluster_id": 9,
+      "issue_count": 27,
+      "top_failure_classes": "wrong_file",
+      "severities": "P1",
+      "owner_team": "Retrieval & Context",
+      "sample_text": "Retrieved irrelevant file README.md for task TASK-0183; needed tests/test_api.py"
+    },
+    {
+      "cluster_id": 5,
+      "issue_count": 23,
+      "top_failure_classes": "flaky_eval",
+      "severities": "P2",
+      "owner_team": "Eval & Regression",
+      "sample_text": "Flaky eval harness flake on task TASK-0087; rerun passed"
+    },
+    {
+      "cluster_id": 10,
+      "issue_count": 12,
+      "top_failure_classes": "tool_error",
+      "severities": "P0",
+      "owner_team": "Agent Tools",
+      "sample_text": "Tool `read_file` failed on task TASK-0025: unexpected empty stdout"
+    }
+  ],
+  "proposals": [
+    {
+      "issue_id": "AF-00000",
+      "failure_class": "tool_error",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 11,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0155",
+        "run_id": "run_9779"
+      }
+    },
+    {
+      "issue_id": "AF-00001",
+      "failure_class": "wrong_file",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 0,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0026",
+        "run_id": "run_8404"
+      }
+    },
+    {
+      "issue_id": "AF-00002",
+      "failure_class": "tool_error",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 11,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0111",
+        "run_id": "run_4190"
+      }
+    },
+    {
+      "issue_id": "AF-00003",
+      "failure_class": "context_overflow",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 3,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0155",
+        "run_id": "run_7146"
+      }
+    },
+    {
+      "issue_id": "AF-00004",
+      "failure_class": "test_fail",
+      "severity": "P0",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 2,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0065",
+        "run_id": "run_5280"
+      }
+    },
+    {
+      "issue_id": "AF-00005",
+      "failure_class": "flaky_eval",
+      "severity": "P2",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 5,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0087",
+        "run_id": "run_8242"
+      }
+    },
+    {
+      "issue_id": "AF-00006",
+      "failure_class": "wrong_edit",
+      "severity": "P0",
+      "proposed_fix": "Add API/symbol existence checks before apply_patch; expand regression tests.",
+      "evidence": {
+        "cluster": 6,
+        "owner": {
+          "team": "Codegen Quality",
+          "slack": "#agent-codegen",
+          "reason": "category:codegen"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0136",
+        "run_id": "run_6982"
+      }
+    },
+    {
+      "issue_id": "AF-00007",
+      "failure_class": "wrong_file",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 0,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0092",
+        "run_id": "run_5239"
+      }
+    },
+    {
+      "issue_id": "AF-00008",
+      "failure_class": "wrong_file",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 0,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0127",
+        "run_id": "run_4930"
+      }
+    },
+    {
+      "issue_id": "AF-00009",
+      "failure_class": "flaky_eval",
+      "severity": "P2",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 5,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0170",
+        "run_id": "run_6956"
+      }
+    },
+    {
+      "issue_id": "AF-00010",
+      "failure_class": "flaky_eval",
+      "severity": "P2",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 5,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0133",
+        "run_id": "run_1810"
+      }
+    },
+    {
+      "issue_id": "AF-00011",
+      "failure_class": "plan_loop",
+      "severity": "P1",
+      "proposed_fix": "Cap repeated planning steps; inject progress check and early-stop on loops.",
+      "evidence": {
+        "cluster": 8,
+        "owner": {
+          "team": "Agent Planning",
+          "slack": "#agent-planning",
+          "reason": "category:planning"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0033",
+        "run_id": "run_4428"
+      }
+    },
+    {
+      "issue_id": "AF-00012",
+      "failure_class": "context_overflow",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 3,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0073",
+        "run_id": "run_7296"
+      }
+    },
+    {
+      "issue_id": "AF-00013",
+      "failure_class": "wrong_edit",
+      "severity": "P0",
+      "proposed_fix": "Add API/symbol existence checks before apply_patch; expand regression tests.",
+      "evidence": {
+        "cluster": 6,
+        "owner": {
+          "team": "Codegen Quality",
+          "slack": "#agent-codegen",
+          "reason": "category:codegen"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0155",
+        "run_id": "run_9122"
+      }
+    },
+    {
+      "issue_id": "AF-00014",
+      "failure_class": "plan_loop",
+      "severity": "P1",
+      "proposed_fix": "Cap repeated planning steps; inject progress check and early-stop on loops.",
+      "evidence": {
+        "cluster": 8,
+        "owner": {
+          "team": "Agent Planning",
+          "slack": "#agent-planning",
+          "reason": "category:planning"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0061",
+        "run_id": "run_7474"
+      }
+    },
+    {
+      "issue_id": "AF-00015",
+      "failure_class": "tool_timeout",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 7,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0117",
+        "run_id": "run_5445"
+      }
+    },
+    {
+      "issue_id": "AF-00016",
+      "failure_class": "context_overflow",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 3,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0021",
+        "run_id": "run_4121"
+      }
+    },
+    {
+      "issue_id": "AF-00018",
+      "failure_class": "test_fail",
+      "severity": "P0",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 2,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0161",
+        "run_id": "run_4272"
+      }
+    },
+    {
+      "issue_id": "AF-00019",
+      "failure_class": "tool_timeout",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 7,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0061",
+        "run_id": "run_7571"
+      }
+    },
+    {
+      "issue_id": "AF-00020",
+      "failure_class": "tool_timeout",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 7,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0123",
+        "run_id": "run_3789"
+      }
+    },
+    {
+      "issue_id": "AF-00021",
+      "failure_class": "hallucinated_api",
+      "severity": "P0",
+      "proposed_fix": "Add API/symbol existence checks before apply_patch; expand regression tests.",
+      "evidence": {
+        "cluster": 4,
+        "owner": {
+          "team": "Codegen Quality",
+          "slack": "#agent-codegen",
+          "reason": "category:codegen"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0041",
+        "run_id": "run_2626"
+      }
+    },
+    {
+      "issue_id": "AF-00022",
+      "failure_class": "test_fail",
+      "severity": "P0",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 2,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0193",
+        "run_id": "run_2043"
+      }
+    },
+    {
+      "issue_id": "AF-00023",
+      "failure_class": "plan_loop",
+      "severity": "P1",
+      "proposed_fix": "Cap repeated planning steps; inject progress check and early-stop on loops.",
+      "evidence": {
+        "cluster": 8,
+        "owner": {
+          "team": "Agent Planning",
+          "slack": "#agent-planning",
+          "reason": "category:planning"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0067",
+        "run_id": "run_1047"
+      }
+    },
+    {
+      "issue_id": "AF-00024",
+      "failure_class": "tool_timeout",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 7,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0014",
+        "run_id": "run_1403"
+      }
+    },
+    {
+      "issue_id": "AF-00025",
+      "failure_class": "plan_loop",
+      "severity": "P1",
+      "proposed_fix": "Cap repeated planning steps; inject progress check and early-stop on loops.",
+      "evidence": {
+        "cluster": 8,
+        "owner": {
+          "team": "Agent Planning",
+          "slack": "#agent-planning",
+          "reason": "category:planning"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0064",
+        "run_id": "run_3513"
+      }
+    },
+    {
+      "issue_id": "AF-00026",
+      "failure_class": "tool_timeout",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 7,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0060",
+        "run_id": "run_1225"
+      }
+    },
+    {
+      "issue_id": "AF-00027",
+      "failure_class": "tool_timeout",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 7,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0087",
+        "run_id": "run_5574"
+      }
+    },
+    {
+      "issue_id": "AF-00028",
+      "failure_class": "wrong_edit",
+      "severity": "P0",
+      "proposed_fix": "Add API/symbol existence checks before apply_patch; expand regression tests.",
+      "evidence": {
+        "cluster": 6,
+        "owner": {
+          "team": "Codegen Quality",
+          "slack": "#agent-codegen",
+          "reason": "category:codegen"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0192",
+        "run_id": "run_7509"
+      }
+    },
+    {
+      "issue_id": "AF-00029",
+      "failure_class": "flaky_eval",
+      "severity": "P2",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 5,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0034",
+        "run_id": "run_8621"
+      }
+    },
+    {
+      "issue_id": "AF-00030",
+      "failure_class": "permission_denied",
+      "severity": "P1",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 1,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0050",
+        "run_id": "run_7779"
+      }
+    },
+    {
+      "issue_id": "AF-00031",
+      "failure_class": "hallucinated_api",
+      "severity": "P0",
+      "proposed_fix": "Add API/symbol existence checks before apply_patch; expand regression tests.",
+      "evidence": {
+        "cluster": 4,
+        "owner": {
+          "team": "Codegen Quality",
+          "slack": "#agent-codegen",
+          "reason": "category:codegen"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0185",
+        "run_id": "run_3417"
+      }
+    },
+    {
+      "issue_id": "AF-00032",
+      "failure_class": "permission_denied",
+      "severity": "P1",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 1,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0191",
+        "run_id": "run_3868"
+      }
+    },
+    {
+      "issue_id": "AF-00033",
+      "failure_class": "flaky_eval",
+      "severity": "P2",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 5,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0120",
+        "run_id": "run_7380"
+      }
+    },
+    {
+      "issue_id": "AF-00035",
+      "failure_class": "test_fail",
+      "severity": "P0",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 2,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0037",
+        "run_id": "run_1443"
+      }
+    },
+    {
+      "issue_id": "AF-00036",
+      "failure_class": "permission_denied",
+      "severity": "P1",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 1,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0021",
+        "run_id": "run_8591"
+      }
+    },
+    {
+      "issue_id": "AF-00037",
+      "failure_class": "hallucinated_api",
+      "severity": "P0",
+      "proposed_fix": "Add API/symbol existence checks before apply_patch; expand regression tests.",
+      "evidence": {
+        "cluster": 4,
+        "owner": {
+          "team": "Codegen Quality",
+          "slack": "#agent-codegen",
+          "reason": "category:codegen"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0160",
+        "run_id": "run_5824"
+      }
+    },
+    {
+      "issue_id": "AF-00038",
+      "failure_class": "permission_denied",
+      "severity": "P1",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 1,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0093",
+        "run_id": "run_5300"
+      }
+    },
+    {
+      "issue_id": "AF-00039",
+      "failure_class": "hallucinated_api",
+      "severity": "P0",
+      "proposed_fix": "Add API/symbol existence checks before apply_patch; expand regression tests.",
+      "evidence": {
+        "cluster": 4,
+        "owner": {
+          "team": "Codegen Quality",
+          "slack": "#agent-codegen",
+          "reason": "category:codegen"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0074",
+        "run_id": "run_3671"
+      }
+    },
+    {
+      "issue_id": "AF-00040",
+      "failure_class": "permission_denied",
+      "severity": "P1",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 1,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0096",
+        "run_id": "run_8238"
+      }
+    },
+    {
+      "issue_id": "AF-00041",
+      "failure_class": "tool_error",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 11,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0058",
+        "run_id": "run_2188"
+      }
+    },
+    {
+      "issue_id": "AF-00042",
+      "failure_class": "context_overflow",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 3,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0145",
+        "run_id": "run_8207"
+      }
+    },
+    {
+      "issue_id": "AF-00043",
+      "failure_class": "flaky_eval",
+      "severity": "P2",
+      "proposed_fix": "Stabilize eval gate; quarantine flaky tests; fail closed on P0 regressions.",
+      "evidence": {
+        "cluster": 5,
+        "owner": {
+          "team": "Eval & Regression",
+          "slack": "#agent-eval",
+          "reason": "category:evaluation"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0159",
+        "run_id": "run_6544"
+      }
+    },
+    {
+      "issue_id": "AF-00044",
+      "failure_class": "tool_error",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 11,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0114",
+        "run_id": "run_5428"
+      }
+    },
+    {
+      "issue_id": "AF-00045",
+      "failure_class": "permission_denied",
+      "severity": "P1",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 1,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0024",
+        "run_id": "run_7968"
+      }
+    },
+    {
+      "issue_id": "AF-00046",
+      "failure_class": "plan_loop",
+      "severity": "P1",
+      "proposed_fix": "Cap repeated planning steps; inject progress check and early-stop on loops.",
+      "evidence": {
+        "cluster": 8,
+        "owner": {
+          "team": "Agent Planning",
+          "slack": "#agent-planning",
+          "reason": "category:planning"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0179",
+        "run_id": "run_2418"
+      }
+    },
+    {
+      "issue_id": "AF-00047",
+      "failure_class": "wrong_file",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 0,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.0",
+        "task_id": "TASK-0088",
+        "run_id": "run_8021"
+      }
+    },
+    {
+      "issue_id": "AF-00048",
+      "failure_class": "context_overflow",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 3,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0197",
+        "run_id": "run_6733"
+      }
+    },
+    {
+      "issue_id": "AF-00049",
+      "failure_class": "tool_error",
+      "severity": "P0",
+      "proposed_fix": "Harden tool schema validation and retries; add fixture covering this tool error path.",
+      "evidence": {
+        "cluster": 11,
+        "owner": {
+          "team": "Agent Tools",
+          "slack": "#agent-tools",
+          "reason": "category:tool_use"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0137",
+        "run_id": "run_5126"
+      }
+    },
+    {
+      "issue_id": "AF-00050",
+      "failure_class": "wrong_file",
+      "severity": "P1",
+      "proposed_fix": "Tighten retrieval filters and file-ranking; add grounding check before edits.",
+      "evidence": {
+        "cluster": 9,
+        "owner": {
+          "team": "Retrieval & Context",
+          "slack": "#agent-retrieval",
+          "reason": "category:retrieval"
+        },
+        "agent_version": "devin-sim-1.1",
+        "task_id": "TASK-0183",
+        "run_id": "run_3554"
+      }
+    },
+    {
+      "issue_id": "AF-00052",
+      "failure_class": "plan_loop",
+      "severity": "P1",
+      "proposed_fix": "Cap repeated planning steps; inject progress check and early-stop on loops.",
+      "evidence": {
+        "cluster": 8,
+        "owner": {
+          "team": "Agent Planning",
+          "slack": "#agent-planning",
+          "reason": "category:planning"
+        },
+        "agent_version": "devin-sim-0.9",
+        "task_id": "TASK-0161",
+        "run_id": "run_2406"
+      }
+    }
+  ],
+  "how_agents_use_this": "Ingest coding-agent run telemetry \u2192 cluster near-duplicate failures \u2192 attribute by taxonomy \u2192 route to owning agent teams \u2192 track regressions in BI."
+}

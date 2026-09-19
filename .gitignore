@@ -3,6 +3,4 @@ __pycache__/
 .pytest_cache/
 .venv/
 venv/
-data/sample/*.json
-data/sample/*.jsonl
 .DS_Store

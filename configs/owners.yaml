@@ -1,23 +1,27 @@
-# Route failure categories to owning teams (illustrative).
+# Route coding-agent eval failures to owning teams.
 
 owners:
-  perception:
-    team: Perception
-    slack: "#perception-oncall"
-    keywords: [obstacle, detection, lidar, camera, false_positive]
+  tool_use:
+    team: Agent Tools
+    slack: "#agent-tools"
+    keywords: [tool_error, tool_timeout, missing_tool, bad_args, shell_failed]
+  retrieval:
+    team: Retrieval & Context
+    slack: "#agent-retrieval"
+    keywords: [retrieval, grounding, wrong_file, context_overflow, stale_index]
   planning:
-    team: Motion Planning
-    slack: "#planning-oncall"
-    keywords: [trajectory, stall, route, progress, planner]
-  control:
-    team: Vehicle Control
-    slack: "#controls-oncall"
-    keywords: [brake, lateral, comfort, jerk, tracking]
-  localization:
-    team: Localization
-    slack: "#localization-oncall"
-    keywords: [map_match, gps, lane, localization]
+    team: Agent Planning
+    slack: "#agent-planning"
+    keywords: [plan_fail, wrong_step, loop, infinite_retry, stuck]
+  codegen:
+    team: Codegen Quality
+    slack: "#agent-codegen"
+    keywords: [wrong_edit, hallucinated_api, syntax_error, type_error, import_error]
+  evaluation:
+    team: Eval & Regression
+    slack: "#agent-eval"
+    keywords: [test_fail, assertion, flaky, regression, eval_gate]
   default:
-    team: Autonomy Eval
-    slack: "#eval-triage"
+    team: Agent Reliability
+    slack: "#agent-triage"
     keywords: []

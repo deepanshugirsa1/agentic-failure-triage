@@ -1,0 +1,44 @@
+# Canonical failure taxonomy for coding-agent evaluation runs.
+# Severity: P0 blockers, P1 user-visible, P2 recoverable noise.
+
+classes:
+  tool_error:
+    stage: tool_use
+    severity: P0
+    description: Agent invoked a tool that failed or returned an unexpected error.
+  tool_timeout:
+    stage: tool_use
+    severity: P0
+    description: Tool call exceeded deadline before returning a result.
+  wrong_edit:
+    stage: codegen
+    severity: P0
+    description: Agent edited the wrong file or applied an incorrect patch.
+  hallucinated_api:
+    stage: codegen
+    severity: P0
+    description: Agent called a non-existent API, symbol, or package.
+  test_fail:
+    stage: evaluation
+    severity: P0
+    description: Task tests failed after the agent claimed completion.
+  wrong_file:
+    stage: retrieval
+    severity: P1
+    description: Agent retrieved or opened an irrelevant file for the task.
+  context_overflow:
+    stage: retrieval
+    severity: P1
+    description: Context window overflow dropped required task instructions.
+  plan_loop:
+    stage: planning
+    severity: P1
+    description: Agent repeated the same planning step without progress.
+  permission_denied:
+    stage: tool_use
+    severity: P1
+    description: Agent attempted an action blocked by sandbox policy.
+  flaky_eval:
+    stage: evaluation
+    severity: P2
+    description: Eval harness noise unrelated to agent quality.
