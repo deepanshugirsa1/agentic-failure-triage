@@ -5,4 +5,10 @@ __pycache__/
 venv/
 data/sample/*.json
 data/sample/*.jsonl
+data/warehouse/
+data/cache/
+data/lake/
+*.db
+.env
+.hf-cache
 .DS_Store

@@ -1,0 +1,337 @@
+{
+  "totals": {
+    "runs": 300,
+    "success": 100,
+    "unsuccessful": 196,
+    "unknown": 4,
+    "duration_missing": 300,
+    "input_tokens_missing": 300,
+    "output_tokens_missing": 300,
+    "cost_missing": 300,
+    "labeled_failures": 200
+  },
+  "known_outcome_denominator": 296,
+  "success_rate_known_outcomes": 0.33783783783783783,
+  "by_source": [
+    {
+      "source": "nebius",
+      "runs": 150,
+      "success": 17,
+      "unsuccessful": 133,
+      "unknown": 0
+    },
+    {
+      "source": "nvidia",
+      "runs": 150,
+      "success": 83,
+      "unsuccessful": 63,
+      "unknown": 4
+    }
+  ],
+  "by_model": [
+    {
+      "model_name": "swe-agent-llama-70b",
+      "source": "nebius",
+      "runs": 140,
+      "success": 16,
+      "unsuccessful": 124,
+      "unknown": 0
+    },
+    {
+      "model_name": "Qwen3.8-Flash-Next",
+      "source": "nvidia",
+      "runs": 130,
+      "success": 76,
+      "unsuccessful": 54,
+      "unknown": 0
+    },
+    {
+      "model_name": "MiniMax-M2.5",
+      "source": "nvidia",
+      "runs": 20,
+      "success": 7,
+      "unsuccessful": 9,
+      "unknown": 4
+    },
+    {
+      "model_name": "swe-agent-llama-8b",
+      "source": "nebius",
+      "runs": 10,
+      "success": 1,
+      "unsuccessful": 9,
+      "unknown": 0
+    }
+  ],
+  "by_framework": [
+    {
+      "agent_framework": "swe-agent",
+      "runs": 210,
+      "success": 50,
+      "unsuccessful": 156
+    },
+    {
+      "agent_framework": "openhands",
+      "runs": 40,
+      "success": 19,
+      "unsuccessful": 21
+    },
+    {
+      "agent_framework": "mini-swe-agent",
+      "runs": 30,
+      "success": 19,
+      "unsuccessful": 11
+    },
+    {
+      "agent_framework": "claude-code",
+      "runs": 20,
+      "success": 12,
+      "unsuccessful": 8
+    }
+  ],
+  "categories": [
+    {
+      "failure_category": "(none)",
+      "failure_evidence": "none",
+      "runs": 100
+    },
+    {
+      "failure_category": "unsuccessful_task_completion",
+      "failure_evidence": "direct",
+      "runs": 53
+    },
+    {
+      "failure_category": "timeout_or_resource",
+      "failure_evidence": "direct",
+      "runs": 45
+    },
+    {
+      "failure_category": "tool_execution_failure",
+      "failure_evidence": "heuristic",
+      "runs": 42
+    },
+    {
+      "failure_category": "environment_or_dependency",
+      "failure_evidence": "direct",
+      "runs": 33
+    },
+    {
+      "failure_category": "test_failure",
+      "failure_evidence": "direct",
+      "runs": 23
+    },
+    {
+      "failure_category": "unknown",
+      "failure_evidence": "direct",
+      "runs": 4
+    }
+  ],
+  "steps": {
+    "steps_success": 91.28,
+    "steps_unsuccessful": 78.10714285714286,
+    "n_success": 100,
+    "n_unsuccessful": 196
+  },
+  "repositories": [
+    {
+      "repository": "Melevir/cognitive_complexity",
+      "runs": 45,
+      "unsuccessful": 28
+    },
+    {
+      "repository": "Azure/azure-functions-python-worker",
+      "runs": 15,
+      "unsuccessful": 15
+    },
+    {
+      "repository": "ahawker/ulid",
+      "runs": 15,
+      "unsuccessful": 15
+    },
+    {
+      "repository": "TACC/agavepy",
+      "runs": 13,
+      "unsuccessful": 13
+    },
+    {
+      "repository": "PyCQA/pyflakes",
+      "runs": 12,
+      "unsuccessful": 12
+    },
+    {
+      "repository": "ShawHahnLab/igseq",
+      "runs": 12,
+      "unsuccessful": 12
+    },
+    {
+      "repository": "absent1706/sqlalchemy-mixins",
+      "runs": 12,
+      "unsuccessful": 12
+    },
+    {
+      "repository": "AnalogJ/lexicon",
+      "runs": 11,
+      "unsuccessful": 11
+    },
+    {
+      "repository": "ReproNim/reproman",
+      "runs": 7,
+      "unsuccessful": 7
+    },
+    {
+      "repository": "RDFLib/rdflib",
+      "runs": 5,
+      "unsuccessful": 5
+    },
+    {
+      "repository": "app-sre/qontract-reconcile",
+      "runs": 10,
+      "unsuccessful": 3
+    },
+    {
+      "repository": "fonttools/fonttools",
+      "runs": 4,
+      "unsuccessful": 3
+    },
+    {
+      "repository": "TheFriendlyCoder/pyjen",
+      "runs": 3,
+      "unsuccessful": 3
+    },
+    {
+      "repository": "canonical/operator",
+      "runs": 3,
+      "unsuccessful": 2
+    },
+    {
+      "repository": "lancedb/lancedb",
+      "runs": 2,
+      "unsuccessful": 2
+    }
+  ],
+  "batches": [
+    {
+      "source": "nebius",
+      "scanned": 300,
+      "inserted": 150,
+      "duplicates": 150,
+      "quarantined": 0
+    },
+    {
+      "source": "nvidia",
+      "scanned": 300,
+      "inserted": 150,
+      "duplicates": 150,
+      "quarantined": 0
+    }
+  ],
+  "nebius_model_cohorts": [
+    {
+      "cohort": "swe-agent-llama-70b",
+      "runs": 140,
+      "success": 16,
+      "unsuccessful": 124,
+      "unknown": 0,
+      "known_outcomes": 140,
+      "success_rate": 0.11428571428571428,
+      "ci_low": 0.07158260788024348,
+      "ci_high": 0.17759074700677746
+    },
+    {
+      "cohort": "swe-agent-llama-8b",
+      "runs": 10,
+      "success": 1,
+      "unsuccessful": 9,
+      "unknown": 0,
+      "known_outcomes": 10,
+      "success_rate": 0.1,
+      "ci_low": 0.017876212896073995,
+      "ci_high": 0.4041500295247722
+    }
+  ],
+  "nvidia_framework_cohorts": [
+    {
+      "cohort": "swe-agent",
+      "runs": 60,
+      "success": 33,
+      "unsuccessful": 23,
+      "unknown": 4,
+      "known_outcomes": 56,
+      "success_rate": 0.5892857142857143,
+      "ci_low": 0.4587759674567856,
+      "ci_high": 0.7083322579599177
+    },
+    {
+      "cohort": "openhands",
+      "runs": 40,
+      "success": 19,
+      "unsuccessful": 21,
+      "unknown": 0,
+      "known_outcomes": 40,
+      "success_rate": 0.475,
+      "ci_low": 0.329354700094151,
+      "ci_high": 0.6250263800287721
+    },
+    {
+      "cohort": "mini-swe-agent",
+      "runs": 30,
+      "success": 19,
+      "unsuccessful": 11,
+      "unknown": 0,
+      "known_outcomes": 30,
+      "success_rate": 0.6333333333333333,
+      "ci_low": 0.4551356351862472,
+      "ci_high": 0.7812607928773656
+    },
+    {
+      "cohort": "claude-code",
+      "runs": 20,
+      "success": 12,
+      "unsuccessful": 8,
+      "unknown": 0,
+      "known_outcomes": 20,
+      "success_rate": 0.6,
+      "ci_low": 0.3865814992347542,
+      "ci_high": 0.7811934687282198
+    }
+  ],
+  "nebius_pair": {
+    "source": "nebius",
+    "field": "model_name",
+    "cohort_a": "swe-agent-llama-70b",
+    "cohort_b": "swe-agent-llama-8b",
+    "tasks_seen": 11,
+    "excluded_one_sided": 9,
+    "excluded_unknown": 0,
+    "excluded_ambiguous": 2,
+    "paired_n": 0,
+    "both_success": 0,
+    "only_a_success": 0,
+    "only_b_success": 0,
+    "neither_success": 0,
+    "interval": null,
+    "comparable": false
+  },
+  "nvidia_framework_pair": {
+    "source": "nvidia",
+    "field": "agent_framework",
+    "cohort_a": "swe-agent",
+    "cohort_b": "openhands",
+    "tasks_seen": 100,
+    "excluded_one_sided": 100,
+    "excluded_unknown": 0,
+    "excluded_ambiguous": 0,
+    "paired_n": 0,
+    "both_success": 0,
+    "only_a_success": 0,
+    "only_b_success": 0,
+    "neither_success": 0,
+    "interval": null,
+    "comparable": false
+  },
+  "missing": {
+    "duration_ms": 300,
+    "input_tokens": 300,
+    "output_tokens": 300,
+    "estimated_cost": 300
+  }
+}

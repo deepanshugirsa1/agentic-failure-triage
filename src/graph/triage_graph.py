@@ -8,7 +8,7 @@ tool orchestration, and evidence retrieval.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any, Callable
+from typing import Callable
 
 
 @dataclass
@@ -29,7 +29,6 @@ def node_cluster(state: TriageState, fn: Callable) -> TriageState:
 
 
 def node_dedupe(state: TriageState, fn: Callable) -> TriageState:
-    texts = [i["text"] for i in state.issues]
     # fn expects (texts, labels) and returns keep mask; pipeline supplies X
     state.keep = fn(state)
     return state
@@ -53,6 +52,13 @@ def node_propose_fix(state: TriageState) -> TriageState:
         "planning": "Inspect planner cost weights for stall corridor; replay scenario in sim.",
         "control": "Tune longitudinal controller; check comfort jerk limits on takeovers.",
         "localization": "Validate map tile freshness; re-run map matching confidence checks.",
+        "tool_execution_failure": "Read the tool observation excerpt and the command that produced it. Do not replay the command from the trajectory.",
+        "invalid_code_change": "Compare the submitted patch with the failing apply log. The patch text stays in the source dataset, not in this summary.",
+        "test_failure": "Open the evaluation log for the named tests. This is a test result, not a tool-crash label.",
+        "environment_or_dependency": "Check the missing module or command in the observation. Confirm it is an environment failure before treating it as a product bug.",
+        "timeout_or_resource": "The source exit status indicates the run stopped on context or time. Inspect how many steps were used.",
+        "unsuccessful_task_completion": "The source marked the task unsuccessful and no tool, test, or environment error was identified. Do not recode this as a tool failure.",
+        "unknown": "The source did not provide an outcome. Leave the run out of the success-rate denominator.",
     }
     props = []
     for issue in state.routed:

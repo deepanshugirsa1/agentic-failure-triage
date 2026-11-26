@@ -1,0 +1,25 @@
+{
+  "instance_id": "app-sre_qontract-reconcile_pr716",
+  "repo": "app-sre/qontract-reconcile",
+  "license": "Apache-2.0",
+  "language": "python",
+  "trajectory_id": "1661f9e1-b48d-4d5a-96f8-d1ff49877928",
+  "resolved": 1,
+  "hf_dataset_name": "AweAI-Team/Scale-SWE",
+  "metadata": {
+    "category": "feature-request",
+    "teacher_model": {"name": "Qwen3.8-Flash-Next", "enable_thinking": true, "reasoning_effort": "xhigh"}
+  },
+  "tools": [],
+  "messages": [
+    {"role": "system", "content": "You are a software engineer.", "tool_calls": []},
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {"type": "function", "id": "call-1", "function": {"name": "bash", "arguments": "{\"command\": \"ls e2e_tests\"}"}}
+      ]
+    },
+    {"role": "tool", "content": "OBSERVATION:\n/testbed/e2e_tests/__init__.py", "tool_calls": []}
+  ]
+}

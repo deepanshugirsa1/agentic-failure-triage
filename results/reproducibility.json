@@ -1,0 +1,68 @@
+{
+  "generated_on": "2026-11-26",
+  "python": "3.12.10",
+  "engine_measured": "sqlite",
+  "postgres_measured": false,
+  "coverage_measured": false,
+  "tests": {
+    "command": "pytest -q",
+    "passed": 20,
+    "warnings": 2
+  },
+  "packages": {
+    "fastapi": "0.141.1",
+    "uvicorn": "0.52.4",
+    "datasets": "5.2.0",
+    "huggingface_hub": "2.5.0",
+    "streamlit": "1.54.0",
+    "scikit-learn": "1.6.1",
+    "pydantic": "2.9.2",
+    "ruff": "0.16.8",
+    "pytest": "9.1.1"
+  },
+  "sampling": {
+    "rule": "prefix of each split, streaming, stop at limit",
+    "random_seed": null,
+    "cluster_seed": 0,
+    "cluster_k": 8,
+    "nebius_limit": 150,
+    "nvidia_slices": [
+      ["v2.0", "sweagent", 40],
+      ["v2.0", "openhands", 40],
+      ["v2.0", "minisweagent", 30],
+      ["v2.0", "claudecode", 20],
+      ["v1.0", "sweagent", 20]
+    ]
+  },
+  "datasets": {
+    "nebius": {
+      "name": "nebius/SWE-agent-trajectories",
+      "revision": "68195a1450865274106246d0d0296a1d6807b88e",
+      "license": "CC BY 4.0",
+      "rows_inserted": 150
+    },
+    "nvidia": {
+      "name": "nvidia/Open-SWE-Traces",
+      "revision": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+      "license": "CC BY 4.0",
+      "rows_inserted": 150
+    },
+    "local_files_ingested": 0
+  },
+  "warehouse": {
+    "runs": 300,
+    "events": 25084,
+    "quarantine_rows": 0,
+    "replay_duplicates_prevented": 300,
+    "success": 100,
+    "unsuccessful": 196,
+    "unknown": 4
+  },
+  "load_test": {
+    "file": "results/load_test.json",
+    "http_throughput_rps": 875.3087651106109,
+    "http_p95_ms": 18.076200038194656,
+    "requests": 200,
+    "workers": 8
+  }
+}

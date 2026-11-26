@@ -1,0 +1,22 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////data/agent_telemetry.db
+    volumes:
+      - ./data/warehouse:/data
+
+  # Optional. Start with: docker compose --profile postgres up
+  # Set POSTGRES_USER and POSTGRES_PASSWORD in a gitignored .env.
+  # The API uses Postgres only when DATABASE_URL starts with postgres.
+  postgres:
+    image: postgres:16-alpine
+    profiles: ["postgres"]
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: telemetry
+    ports:
+      - "54330:5432"

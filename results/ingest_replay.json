@@ -1,0 +1,25 @@
+[
+  {
+    "batch_id": "72ee36d8b3e64814ae935b8513d1c284",
+    "source": "nebius",
+    "dataset_version": "68195a1450865274106246d0d0296a1d6807b88e",
+    "scanned": 150,
+    "inserted": 0,
+    "duplicates": 150,
+    "quarantined": 0,
+    "started_at": "2026-11-26T21:33:41.342810+00:00",
+    "finished_at": "2026-11-26T21:33:41.348049+00:00"
+  },
+  {
+    "batch_id": "27d1a48fc48243a58d42190bb7045ae2",
+    "source": "nvidia",
+    "dataset_version": "4fa4c2ae9afc6b397bc50391d43450c79993c138",
+    "scanned": 150,
+    "inserted": 0,
+    "duplicates": 150,
+    "quarantined": 0,
+    "started_at": "2026-11-26T21:39:28.245782+00:00",
+    "finished_at": "2026-11-26T21:39:28.287704+00:00",
+    "dataset_sha": "4fa4c2ae9afc6b397bc50391d43450c79993c138"
+  }
+]

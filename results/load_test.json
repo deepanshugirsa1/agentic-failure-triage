@@ -1,0 +1,23 @@
+{
+  "in_process": {
+    "mode": "starlette TestClient, in-process",
+    "requests": 200,
+    "workers": 8,
+    "wall_seconds": 0.3906455999240279,
+    "throughput_rps": 511.9730006914084,
+    "p50_ms": 13.720399932935834,
+    "p95_ms": 25.840200018137693,
+    "n": 200
+  },
+  "http": {
+    "mode": "uvicorn HTTP",
+    "url": "http://127.0.0.1:8765/v1/runs",
+    "requests": 200,
+    "workers": 8,
+    "wall_seconds": 0.22849080001469702,
+    "throughput_rps": 875.3087651106109,
+    "p50_ms": 7.6527000637725,
+    "p95_ms": 18.076200038194656,
+    "n": 200
+  }
+}

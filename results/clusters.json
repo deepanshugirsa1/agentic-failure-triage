@@ -1,0 +1,234 @@
+{
+  "input_unsuccessful": 196,
+  "kept_after_dedupe": 121,
+  "routed": 121,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "size": 22,
+      "top_terms": [
+        "testbed",
+        "py testbed",
+        "py",
+        "observation",
+        "testbed tests",
+        "node_modules"
+      ],
+      "representative_run_id": "nvidia:v1.0:0b3053f8-148d-4d68-92d0-875495994106",
+      "summary": "22 unsuccessful runs share similar text. Most common source label: tool_execution_failure. Most common repository: PyCQA/docformatter. Terms describe the text, not a diagnosed root cause.",
+      "categories": {
+        "unsuccessful_task_completion": 7,
+        "environment_or_dependency": 6,
+        "tool_execution_failure": 9
+      },
+      "repositories": {
+        "PyCQA/docformatter": 1,
+        "mozilla-services/react-jsonschema-form": 1,
+        "k8ssandra/k8ssandra-operator": 1,
+        "nuxt/nuxt.js": 1,
+        "alteryx/woodwork": 1
+      },
+      "models": {
+        "MiniMax-M2.5": 9,
+        "Qwen3.8-Flash-Next": 13
+      },
+      "kept_after_dedupe": 22
+    },
+    {
+      "cluster_id": 1,
+      "size": 55,
+      "top_terms": [
+        "the",
+        "you",
+        "to",
+        "igseq",
+        "file",
+        "python_threadpool_thread_count"
+      ],
+      "representative_run_id": "nebius:68195a1450865274106246d0d0296a1d6807b88e:8fb37e1da88f8f406122b03c1d334f1d",
+      "summary": "55 unsuccessful runs share similar text. Most common source label: unsuccessful_task_completion. Most common repository: Azure/azure-functions-python-worker. Terms describe the text, not a diagnosed root cause.",
+      "categories": {
+        "test_failure": 13,
+        "unsuccessful_task_completion": 15,
+        "tool_execution_failure": 10,
+        "timeout_or_resource": 14,
+        "environment_or_dependency": 3
+      },
+      "repositories": {
+        "Azure/azure-functions-python-worker": 15,
+        "TACC/agavepy": 13,
+        "ShawHahnLab/igseq": 12,
+        "ReproNim/reproman": 7,
+        "RDFLib/rdflib": 5
+      },
+      "models": {
+        "swe-agent-llama-70b": 55
+      },
+      "kept_after_dedupe": 30
+    },
+    {
+      "cluster_id": 2,
+      "size": 28,
+      "top_terms": [
+        "word",
+        "the",
+        "test_real_function",
+        "cognitive_complexity",
+        "get_code_snippet_compexity",
+        "def"
+      ],
+      "representative_run_id": "nebius:68195a1450865274106246d0d0296a1d6807b88e:b247b20a517adbe91605143211bf4968",
+      "summary": "28 unsuccessful runs share similar text. Most common source label: unsuccessful_task_completion. Most common repository: Melevir/cognitive_complexity. Terms describe the text, not a diagnosed root cause.",
+      "categories": {
+        "unsuccessful_task_completion": 15,
+        "tool_execution_failure": 2,
+        "timeout_or_resource": 6,
+        "test_failure": 3,
+        "environment_or_dependency": 2
+      },
+      "repositories": {
+        "Melevir/cognitive_complexity": 28
+      },
+      "models": {
+        "swe-agent-llama-70b": 24,
+        "swe-agent-llama-8b": 4
+      },
+      "kept_after_dedupe": 11
+    },
+    {
+      "cluster_id": 3,
+      "size": 12,
+      "top_terms": [
+        "pyflakes",
+        "fail py",
+        "bar",
+        "ok",
+        "ok py",
+        "fail"
+      ],
+      "representative_run_id": "nebius:68195a1450865274106246d0d0296a1d6807b88e:e3210e40fd3ee99df6956f6ca6c25a24",
+      "summary": "12 unsuccessful runs share similar text. Most common source label: timeout_or_resource. Most common repository: PyCQA/pyflakes. Terms describe the text, not a diagnosed root cause.",
+      "categories": {
+        "unsuccessful_task_completion": 2,
+        "test_failure": 1,
+        "timeout_or_resource": 8,
+        "tool_execution_failure": 1
+      },
+      "repositories": {
+        "PyCQA/pyflakes": 12
+      },
+      "models": {
+        "swe-agent-llama-70b": 12
+      },
+      "kept_after_dedupe": 3
+    },
+    {
+      "cluster_id": 4,
+      "size": 12,
+      "top_terms": [
+        "sqlalchemy",
+        "mixins",
+        "sqlalchemy mixins",
+        "sqlalchemy orm",
+        "orm",
+        "myclass"
+      ],
+      "representative_run_id": "nebius:68195a1450865274106246d0d0296a1d6807b88e:05a7cec14288dbc2d21fe21178068b03",
+      "summary": "12 unsuccessful runs share similar text. Most common source label: timeout_or_resource. Most common repository: absent1706/sqlalchemy-mixins. Terms describe the text, not a diagnosed root cause.",
+      "categories": {
+        "tool_execution_failure": 5,
+        "timeout_or_resource": 7
+      },
+      "repositories": {
+        "absent1706/sqlalchemy-mixins": 12
+      },
+      "models": {
+        "swe-agent-llama-70b": 12
+      },
+      "kept_after_dedupe": 4
+    },
+    {
+      "cluster_id": 5,
+      "size": 15,
+      "top_terms": [
+        "ulid",
+        "the",
+        "from_str",
+        "base32",
+        "reproduce py",
+        "file ulid"
+      ],
+      "representative_run_id": "nebius:68195a1450865274106246d0d0296a1d6807b88e:69a02a3dbef9eec06f0e4d606404b866",
+      "summary": "15 unsuccessful runs share similar text. Most common source label: unsuccessful_task_completion. Most common repository: ahawker/ulid. Terms describe the text, not a diagnosed root cause.",
+      "categories": {
+        "timeout_or_resource": 5,
+        "unsuccessful_task_completion": 9,
+        "tool_execution_failure": 1
+      },
+      "repositories": {
+        "ahawker/ulid": 15
+      },
+      "models": {
+        "swe-agent-llama-70b": 10,
+        "swe-agent-llama-8b": 5
+      },
+      "kept_after_dedupe": 4
+    },
+    {
+      "cluster_id": 6,
+      "size": 11,
+      "top_terms": [
+        "lexicon",
+        "memset",
+        "the",
+        "row",
+        "file",
+        "py line"
+      ],
+      "representative_run_id": "nebius:68195a1450865274106246d0d0296a1d6807b88e:ee4e74a5ffa7a33620ce81df264dd5b9",
+      "summary": "11 unsuccessful runs share similar text. Most common source label: test_failure. Most common repository: AnalogJ/lexicon. Terms describe the text, not a diagnosed root cause.",
+      "categories": {
+        "timeout_or_resource": 5,
+        "test_failure": 6
+      },
+      "repositories": {
+        "AnalogJ/lexicon": 11
+      },
+      "models": {
+        "swe-agent-llama-70b": 11
+      },
+      "kept_after_dedupe": 6
+    },
+    {
+      "cluster_id": 7,
+      "size": 41,
+      "top_terms": [
+        "root",
+        "root root",
+        "oct",
+        "workspace",
+        "rw",
+        "rw root"
+      ],
+      "representative_run_id": "nvidia:v2.0:613d97a3-4c31-4ec0-bfe5-5b08fbd46478",
+      "summary": "41 unsuccessful runs share similar text. Most common source label: environment_or_dependency. Most common repository: fonttools/fonttools. Terms describe the text, not a diagnosed root cause.",
+      "categories": {
+        "unsuccessful_task_completion": 5,
+        "environment_or_dependency": 22,
+        "tool_execution_failure": 14
+      },
+      "repositories": {
+        "fonttools/fonttools": 3,
+        "app-sre/qontract-reconcile": 2,
+        "saltstack/libnacl": 1,
+        "frictionlessdata/datapackage-py": 1,
+        "praw-dev/prawcore": 1
+      },
+      "models": {
+        "Qwen3.8-Flash-Next": 41
+      },
+      "kept_after_dedupe": 41
+    }
+  ],
+  "note": "TF-IDF groups similar observations. It does not identify a causal root cause."
+}

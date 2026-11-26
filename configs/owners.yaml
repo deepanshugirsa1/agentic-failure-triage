@@ -17,6 +17,34 @@ owners:
     team: Localization
     slack: "#localization-oncall"
     keywords: [map_match, gps, lane, localization]
+  tool_execution_failure:
+    team: Agent Platform
+    slack: "#agent-platform"
+    keywords: [traceback, command_failed, tool_error]
+  invalid_code_change:
+    team: Agent Platform
+    slack: "#agent-platform"
+    keywords: [patch_failed, does_not_apply]
+  test_failure:
+    team: Evaluation
+    slack: "#agent-eval"
+    keywords: [pytest, assertionerror, test_failure]
+  environment_or_dependency:
+    team: Agent Platform
+    slack: "#agent-platform"
+    keywords: [modulenotfounderror, command_not_found, dependency]
+  timeout_or_resource:
+    team: Agent Platform
+    slack: "#agent-platform"
+    keywords: [timeout, exit_context, context_length]
+  unsuccessful_task_completion:
+    team: Evaluation
+    slack: "#agent-eval"
+    keywords: [unresolved, not_resolved]
+  unknown:
+    team: Evaluation
+    slack: "#agent-eval"
+    keywords: []
   default:
     team: Autonomy Eval
     slack: "#eval-triage"
