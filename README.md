@@ -151,6 +151,16 @@ Metric definitions and denominators are in `docs/metrics.md`. The written compar
 - The public sample is a prefix of each split, so some instances appear many times and others never appear.
 - Trajectory text is untrusted. Ingest redacts a few token shapes and truncates observations. It does not execute commands.
 
+## What is and is not claimed
+
+Stated plainly, because a reviewer will check.
+
+- **The 300 rows are a prefix, not a random sample.** Ingest reads the first rows of each split and stops at the limit. There is no seed. This is not a random draw from either dataset, and it is not the full corpus.
+- **SQLite is the measured engine.** The warehouse, the metric queries, and the load test ran on SQLite. A Postgres URL is accepted when `psycopg` is installed. That service was not started, and none of the numbers below were measured on Postgres.
+- **Duration, tokens, and cost are null on all 300 runs.** The sources do not carry `duration_ms`, token counts, or cost. Those columns stay null. They are not zero-filled.
+- **Which tool fails most is unanswerable from this data.** Tool name is null on error events. An error observation is not tied to a tool name, so a ranking of failing tools cannot be computed.
+- **0.338 describes this slice, not these models.** Known-outcome success is 100/296 on the ingested prefixes. It is not a quality ranking of the models in the slice.
+
 ## Measured results
 
-On 26 Nov 2026 this machine ingested **300** runs (150 Nebius, 150 NVIDIA), **25,084** events, **0** quarantined public rows, and a replay that prevented **300** duplicate runs. Known-outcome success was **100/296**. Local `GET /v1/runs` on uvicorn, 200 requests and 8 workers, measured **875.3** requests/second and **p95 18.1 ms**. Full tables are in `results/REPORT.md`.
+On 26 Nov 2026 this machine ingested **300** runs (150 Nebius, 150 NVIDIA), **25,084** events, **0** quarantined public rows, and a replay that prevented **300** duplicate runs. Known-outcome success was **100/296**. Local `GET /v1/runs` on uvicorn, 200 requests and 8 workers, measured **875.3** requests/second and **p95 18.1 ms**. The load-test record is `artifacts/load_test.json`. Full tables are in `results/REPORT.md`.

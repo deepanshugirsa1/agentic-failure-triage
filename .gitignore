@@ -6,6 +6,8 @@ venv/
 data/sample/*.json
 data/sample/*.jsonl
 data/warehouse/
+data/warehouse/*.db
+data/raw/
 data/cache/
 data/lake/
 *.db
