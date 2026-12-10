@@ -10,16 +10,24 @@ from pathlib import Path
 from src.telemetry.db import Database
 from src.telemetry.normalize import normalize_local
 from src.telemetry.service import ingest_many
-from src.telemetry.sources import NEBIUS_DATASET, NVIDIA_DATASET, stream_nebius, stream_nvidia
+from src.telemetry.sources import (
+    NEBIUS_DATASET,
+    NEBIUS_REVISION,
+    NVIDIA_DATASET,
+    NVIDIA_REVISION,
+    stream_nebius,
+    stream_nvidia,
+)
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
 
 
 def _revision(dataset: str) -> str:
-    from huggingface_hub import HfApi
-
-    info = HfApi().dataset_info(dataset)
-    return info.sha
+    pinned = {
+        NEBIUS_DATASET: NEBIUS_REVISION,
+        NVIDIA_DATASET: NVIDIA_REVISION,
+    }
+    return pinned[dataset]
 
 
 def main() -> None:

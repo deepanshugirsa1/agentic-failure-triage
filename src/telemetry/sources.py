@@ -17,6 +17,8 @@ logger = logging.getLogger("telemetry.sources")
 
 NVIDIA_DATASET = "nvidia/Open-SWE-Traces"
 NEBIUS_DATASET = "nebius/SWE-agent-trajectories"
+NVIDIA_REVISION = "4fa4c2ae9afc6b397bc50391d43450c79993c138"
+NEBIUS_REVISION = "68195a1450865274106246d0d0296a1d6807b88e"
 
 FRAMEWORK_BY_SPLIT = {
     "sweagent": "swe-agent",
@@ -64,10 +66,12 @@ def stream_nebius(
     from datasets import load_dataset
 
     def _open():
-        kwargs = {"split": "train", "streaming": True}
-        if hf_revision:
-            kwargs["revision"] = hf_revision
-        return load_dataset(NEBIUS_DATASET, **kwargs)
+        return load_dataset(
+            NEBIUS_DATASET,
+            split="train",
+            streaming=True,
+            revision=hf_revision or NEBIUS_REVISION,
+        )
 
     dataset = _retry(_open)
     rows: list[NormalizedRun | QuarantineItem] = []
@@ -97,7 +101,13 @@ def stream_nvidia(
         framework = FRAMEWORK_BY_SPLIT[split]
 
         def _open(config=config, split=split):
-            return load_dataset(NVIDIA_DATASET, config, split=split, streaming=True)
+            return load_dataset(
+                NVIDIA_DATASET,
+                config,
+                split=split,
+                streaming=True,
+                revision=NVIDIA_REVISION,
+            )
 
         dataset = _retry(_open)
         taken = 0
